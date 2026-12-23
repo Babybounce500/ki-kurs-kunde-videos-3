@@ -1,0 +1,290 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.403
+Willkommen zum Modul Imitieren und
+Variieren.
+
+00:00:03.453 --> 00:00:10.460
+Hier geht es darum, wie aus einem guten
+Stück viele Varianten werden, ohne dass die
+Qualität mitwandert.
+
+00:00:10.510 --> 00:00:20.909
+Du lernst, Struktur zu übernehmen statt
+Inhalte zu kopieren, Daten, Vorlage und
+Profil zu trennen und einen Vertrag zu
+schreiben, der jede Variante prüft.
+
+00:00:20.959 --> 00:00:24.030
+Am Ende hast du eine kleine Familie
+entworfen.
+
+00:00:25.317 --> 00:00:29.307
+Imitieren heißt in der Fabrik nicht, das
+Original abzuschreiben.
+
+00:00:29.357 --> 00:00:37.828
+Gemeint ist, die Struktur eines
+funktionierenden Stücks zu übernehmen:
+Aufbau, Abschnitte, Prüfregeln und die
+Reihenfolge der Schritte.
+
+00:00:37.878 --> 00:00:40.984
+Die Inhalte baut die Linie bei jeder
+Variante neu.
+
+00:00:41.034 --> 00:00:46.097
+So wird aus einem einzelnen Stück eine
+Vorlage, die sich wiederholt nutzen lässt.
+
+00:00:47.358 --> 00:00:51.176
+Eine Familie braucht vier Teile, die
+getrennt bleiben.
+
+00:00:51.226 --> 00:00:55.688
+Die Daten sind der Inhalt, also Texte,
+Fragen oder Spielregeln.
+
+00:00:55.738 --> 00:00:59.413
+Die Vorlage ist die feste Struktur mit
+Platzhaltern.
+
+00:00:59.463 --> 00:01:05.572
+Das Profil ist eine Sammlung von Schaltern,
+etwa für Farbe, Umfang oder Schwierigkeit.
+
+00:01:05.622 --> 00:01:09.870
+Aus allen dreien entsteht eine Instanz, das
+fertige Produkt.
+
+00:01:09.920 --> 00:01:15.528
+Trennst du sie sauber, ändert sich eine
+Variante, ohne die anderen zu berühren.
+
+00:01:16.817 --> 00:01:19.549
+Die Kopie ist der bequemste Weg am Anfang.
+
+00:01:19.599 --> 00:01:24.384
+Du nimmst eine Datei, passt sie an und hast
+schnell eine zweite Variante.
+
+00:01:24.434 --> 00:01:26.040
+Das Problem kommt später.
+
+00:01:26.090 --> 00:01:32.862
+Jede Änderung lebt nur in dieser Kopie, und
+Fehler, die du dort findest, bleiben in den
+anderen stehen.
+
+00:01:32.912 --> 00:01:38.691
+Die Vorlage braucht mehr Vorarbeit, aber
+danach wirkt jede Verbesserung an einer
+Stelle.
+
+00:01:38.741 --> 00:01:41.407
+Entscheide bewusst, welchen Weg du gehst.
+
+00:01:42.692 --> 00:01:45.799
+Vom Vorbild zur Vorlage gelingt in fünf
+Schritten.
+
+00:01:45.849 --> 00:01:50.092
+Zuerst wählst du ein Stück, das gemessen und
+für gut befunden wurde.
+
+00:01:50.142 --> 00:01:53.122
+Dann notierst du nur die Struktur, ohne
+Inhalte.
+
+00:01:53.172 --> 00:01:57.352
+Jeder Inhalt wird zu einem benannten
+Platzhalter mit Typ und Länge.
+
+00:01:57.402 --> 00:01:59.372
+Danach schreibst du den Vertrag.
+
+00:01:59.422 --> 00:02:05.812
+Zum Schluss baust du einen Validator, ein
+Prüfskript, das jede Instanz gegen den
+Vertrag kontrolliert.
+
+00:02:07.067 --> 00:02:10.402
+Ein Vertrag beschreibt, was jede Variante
+können muss.
+
+00:02:10.452 --> 00:02:14.791
+Er enthält die Pflichtfelder, etwa Titel,
+Kurzbeschreibung und Quelle.
+
+00:02:14.841 --> 00:02:19.931
+Er legt Wertebereiche fest, damit der
+Generator nie an einem Sonderfall scheitert.
+
+00:02:19.981 --> 00:02:24.633
+Er listet die Profilschalter, die eine
+Variante ein- oder ausschalten darf.
+
+00:02:24.683 --> 00:02:30.401
+Und er nennt Sperrzonen, also Dateien und
+Abschnitte, die keine Variante überschreiben
+darf.
+
+00:02:30.451 --> 00:02:34.037
+Fehlt ein Punkt, wird die Familie schnell
+unübersichtlich.
+
+00:02:35.317 --> 00:02:39.829
+Familien scheitern selten an der ersten
+Variante, sondern an der zehnten.
+
+00:02:39.879 --> 00:02:47.828
+Erstens entstehen Dubletten mit Zusätzen wie
+einer Ziffer in Klammern, und niemand weiß
+mehr, welche Datei die Hauptversion ist.
+
+00:02:47.878 --> 00:02:52.265
+Zweitens bekommt eine Variante eine
+Ausnahme, die später alle betrifft.
+
+00:02:52.315 --> 00:02:55.390
+Drittens wird eine Instanz von Hand
+nachgebessert.
+
+00:02:55.440 --> 00:03:00.577
+Diese Nacharbeit geht beim nächsten Erzeugen
+verloren, und der Fehler kehrt zurück.
+
+00:03:01.858 --> 00:03:06.584
+Ein Vertrag lässt sich als kleine Datei
+schreiben, die ein Programm lesen kann.
+
+00:03:06.634 --> 00:03:12.085
+Im Beispiel stehen die Pflichtfelder, die
+erlaubten Layouts und die Sperre für die
+Vorlage.
+
+00:03:12.135 --> 00:03:20.669
+Der Validator ist eine Poka-Yoke, eine
+Vorrichtung zur Fehlervermeidung: Er macht
+eine falsche Instanz sichtbar, bevor sie in
+die Linie kommt.
+
+00:03:20.719 --> 00:03:24.538
+Ein Validator, der nur notiert, aber nicht
+stoppt, prüft nichts.
+
+00:03:25.817 --> 00:03:30.209
+Eine Familie wächst, wenn du Daten und
+Profile ergänzt, nicht die Struktur.
+
+00:03:30.259 --> 00:03:35.422
+Alle Varianten haben dieselben Abschnitte
+und Prüfregeln, deshalb sind sie
+vergleichbar.
+
+00:03:35.472 --> 00:03:40.042
+Jede Variante bringt ihre eigenen Inhalte
+mit, die Vorlage bleibt unverändert.
+
+00:03:40.092 --> 00:03:43.537
+Die wichtigste Kennzahl ist der Aufwand pro
+neuer Variante.
+
+00:03:43.587 --> 00:03:47.387
+Wenn er mit jeder neuen Variante sinkt,
+funktioniert die Familie.
+
+00:03:48.650 --> 00:03:54.535
+Ein Beispiel aus der Fabrik: Ein Spielgerüst
+hat Startseite, Punktestand und
+Neustart-Knopf.
+
+00:03:54.585 --> 00:03:57.438
+Dieser Rahmen wird einmal gebaut und
+geprüft.
+
+00:03:57.488 --> 00:04:00.986
+Jedes Spiel setzt eigene Regeln, Figuren und
+Texte ein.
+
+00:04:01.036 --> 00:04:04.211
+Ein Profil-Schalter wählt Schwierigkeit und
+Farbe.
+
+00:04:04.261 --> 00:04:11.630
+So entsteht aus einer Quelle eine ganze
+Reihe von Spielen, und jedes neue Spiel
+startet mit einem geprüften Gerüst.
+
+00:04:12.900 --> 00:04:16.070
+Beim Nachbau eines Vorbilds hilft eine klare
+Grenze.
+
+00:04:16.120 --> 00:04:23.812
+Mechanik, Lernprinzip und Ablauf lassen sich
+meist leichter übertragen, wenn du sie
+eigenständig neu formulierst und umsetzt.
+
+00:04:23.862 --> 00:04:27.156
+Eine zu enge Nachahmung kann trotzdem
+Probleme machen.
+
+00:04:27.206 --> 00:04:35.145
+Namen, Logos, Wortmarken, Texte, Bilder und
+Musik anderer gehören nicht in deinen
+Nachbau, solange die Rechte nicht geklärt
+sind.
+
+00:04:35.195 --> 00:04:37.870
+Dieser Hinweis ersetzt keine Rechtsberatung.
+
+00:04:37.920 --> 00:04:42.700
+Bei Unsicherheit lässt du den Fall vor der
+Veröffentlichung juristisch prüfen.
+
+00:04:43.983 --> 00:04:46.456
+Die Vorlage ist der Hebel der ganzen Fabrik.
+
+00:04:46.506 --> 00:04:51.675
+Wer sie verbessert, verbessert alle
+Varianten zugleich, ohne eine einzige Kopie
+anzufassen.
+
+00:04:51.725 --> 00:04:59.016
+Wer Varianten kopiert, muss jede
+Verbesserung von Hand wiederholen und
+riskiert, dass Fehler in einzelnen Kopien
+stehen bleiben.
+
+00:04:59.066 --> 00:05:02.973
+Das ist der Unterschied zwischen einem
+Einzelstück und einer Familie.
+
+00:05:04.233 --> 00:05:04.733
+Jetzt du.
+
+00:05:04.783 --> 00:05:08.464
+Nimm ein Stück, das du schon kennst und das
+gut funktioniert.
+
+00:05:08.514 --> 00:05:15.741
+Mach daraus eine Vorlage mit Platzhaltern
+und schreibe den Vertrag mit Pflichtfeldern,
+erlaubten Werten und Sperrzonen.
+
+00:05:15.791 --> 00:05:19.471
+Dann baust du zwei Varianten, indem du nur
+die Daten änderst.
+
+00:05:19.521 --> 00:05:26.870
+Prüfe beide Varianten gegen den Vertrag, mit
+einer Checkliste oder einem kleinen
+Prüfskript, das dir ein Modell schreibt.
+
+00:05:26.920 --> 00:05:30.723
+Notiere, wie viele Handgriffe die zweite
+Variante gekostet hat.
+
+00:05:30.773 --> 00:05:33.903
+Diese Zahl zeigt dir, ob du schon eine
+Familie hast.

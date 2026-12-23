@@ -1,0 +1,312 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.043
+Willkommen zum Modul Deine eigene Fabrik.
+
+00:00:03.093 --> 00:00:13.553
+Du lernst, wie du mit einer einzigen Linie,
+einem Gate und einer Handoff-Datei startest,
+wie ein 30-Tage-Plan aufgebaut ist und was
+in dein Starterpaket gehört.
+
+00:00:13.603 --> 00:00:17.560
+Außerdem erkennst du, auf welcher Reifestufe
+du heute stehst.
+
+00:00:17.610 --> 00:00:20.844
+Am Ende baust du deine erste Linie und
+prüfst sie.
+
+00:00:20.894 --> 00:00:22.880
+Beginnen wir mit der Grundidee.
+
+00:00:24.150 --> 00:00:27.855
+Eine Fabrik wächst aus wenigen Teilen, die
+sauber zusammenpassen.
+
+00:00:27.905 --> 00:00:36.175
+Du brauchst eine Linie für einen Produkttyp,
+ein Gate, das fehlerhafte Stücke stoppt, und
+eine Handoff-Datei, die festhält, wo die
+Arbeit steht.
+
+00:00:36.225 --> 00:00:38.255
+Mehr ist für den Anfang nicht nötig.
+
+00:00:38.305 --> 00:00:40.970
+Die Versuchung ist groß, sofort alles zu
+bauen.
+
+00:00:41.020 --> 00:00:47.210
+Widerstehe ihr, denn eine kleine Linie, die
+läuft, lehrt dich mehr als ein großer Plan,
+der nie fertig wird.
+
+00:00:48.483 --> 00:00:51.267
+Bevor du loslegst, bestimme deinen Stand.
+
+00:00:51.317 --> 00:00:56.728
+Auf L null gibst du einen Prompt ein und
+bekommst ein Ergebnis ohne Gedächtnis.
+
+00:00:56.778 --> 00:01:01.013
+Auf L eins sammelst du Prompts und prüfst
+Ergebnisse von Hand.
+
+00:01:01.063 --> 00:01:05.437
+Auf L zwei gibt es Vorlagen, feste Schritte
+und Handoff-Dateien.
+
+00:01:05.487 --> 00:01:08.340
+L drei bringt Gates, Scores und Manifeste.
+
+00:01:08.390 --> 00:01:13.800
+L vier ergänzt einen Betrieb mit Wächtern,
+und L fünf verbindet mehrere Linien.
+
+00:01:13.850 --> 00:01:19.883
+Dein Ziel ist nicht gleich L fünf, sondern
+die nächste Stufe über deinem heutigen
+Stand.
+
+00:01:21.150 --> 00:01:23.120
+Der Plan umfasst vier Wochen.
+
+00:01:23.170 --> 00:01:30.920
+In Woche eins richtest du eine Linie ein,
+also eine Aufgabe, die du oft wiederholst,
+mit fester Auftragsvorlage.
+
+00:01:30.970 --> 00:01:37.745
+In Woche zwei baust du das Gate, eine
+Checkliste und einen Prüflauf, der Ausschuss
+sichtbar macht.
+
+00:01:37.795 --> 00:01:44.013
+In Woche drei legst du das Gedächtnis an,
+mit Handoff-Datei, Statusnotiz und
+Schutzregeln.
+
+00:01:44.063 --> 00:01:46.172
+Woche vier dient dem Skalieren.
+
+00:01:46.222 --> 00:01:52.370
+Jede Woche baut auf der vorigen auf, und wer
+Woche zwei überspringt, misst später nichts.
+
+00:01:53.650 --> 00:01:56.382
+Der Vergleich zeigt die häufigste
+Stolperfalle.
+
+00:01:56.432 --> 00:02:02.420
+Eine zu große erste Linie will viele
+Produkttypen, viele Regeln und ein perfektes
+System gleichzeitig.
+
+00:02:02.470 --> 00:02:06.683
+Am Ende ist kein Stück fertig, und niemand
+kann sagen, was funktioniert.
+
+00:02:06.733 --> 00:02:10.886
+Eine kleine erste Linie hat einen
+Produkttyp, ein Gate und eine Charge.
+
+00:02:10.936 --> 00:02:16.391
+Fehler zeigen sich früh, das Gate lernt mit,
+und du hast früh ein fertiges Stück in der
+Hand.
+
+00:02:16.441 --> 00:02:19.410
+Der Unterschied liegt im Umfang, nicht im
+Anspruch.
+
+00:02:20.692 --> 00:02:25.908
+Dein Starterpaket stellst du dir nach dem
+Muster der Stationen selbst zusammen.
+
+00:02:25.958 --> 00:02:27.641
+Fünf Teile gehören hinein.
+
+00:02:27.691 --> 00:02:32.773
+Die Ordnerstruktur trennt Auftrag, Rohstoff,
+Ausgabe, Prüfung und Protokolle.
+
+00:02:32.823 --> 00:02:38.505
+Die Regeldatei deines Agenten liest jede
+Sitzung zuerst und enthält die
+Projektregeln.
+
+00:02:38.555 --> 00:02:43.038
+Die Auftragsvorlage hat Ziel, Regelteil,
+Liste und Abnahmekriterien.
+
+00:02:43.088 --> 00:02:46.504
+Die Gate-Checkliste liefert PASS, REVISE
+oder BLOCK.
+
+00:02:46.554 --> 00:02:51.103
+Das Manifest-Format hält Eingabe, Ausgabe
+und Prüfsumme je Lauf fest.
+
+00:02:51.153 --> 00:02:55.702
+Leg die Teile zuerst einfach an und passe
+sie dann an deine Linie an.
+
+00:02:56.983 --> 00:03:01.211
+Die Handoff-Datei ist das Gedächtnis der
+Fabrik, wenn eine Sitzung endet.
+
+00:03:01.261 --> 00:03:06.193
+Die ersten beiden Zeilen nennen Namen und
+Zweck, damit jeder die Datei sofort findet.
+
+00:03:06.243 --> 00:03:09.241
+Die dritte Zeile beschreibt den Stand in
+einem Satz.
+
+00:03:09.291 --> 00:03:14.457
+Die vierte nennt den nächsten Schritt, so
+konkret, dass ihn ein Fremder ausführen
+könnte.
+
+00:03:14.507 --> 00:03:19.673
+Ohne diese Datei beginnt die nächste Sitzung
+bei null, und genau das willst du vermeiden.
+
+00:03:20.942 --> 00:03:24.967
+Das Arbeitsgedächtnis ist die aktuelle
+Sitzung, und es endet mit ihr.
+
+00:03:25.017 --> 00:03:32.466
+Das Projektgedächtnis steckt in der
+Regeldatei deines Agenten, im Status und im
+Handoff, und jede neue Sitzung liest es
+zuerst.
+
+00:03:32.516 --> 00:03:39.670
+Das Langzeitgedächtnis sind Notizen und
+Runbooks, also feste Anleitungen für
+wiederkehrende Fälle, die über Monate
+tragen.
+
+00:03:39.720 --> 00:03:42.505
+Du kennst sie aus dem Modul zur
+Betriebsführung.
+
+00:03:42.555 --> 00:03:49.532
+Wenn du die Ordnung von Anfang an so
+anlegst, verlierst du nichts, wenn du eine
+Pause machst oder das Modell wechselst.
+
+00:03:50.817 --> 00:03:55.856
+Drei Fehler passieren fast jedem am Start,
+und sie lassen sich früh vermeiden.
+
+00:03:55.906 --> 00:03:57.748
+Die erste Linie wird zu groß.
+
+00:03:57.798 --> 00:04:02.772
+Es fehlt ein Gate, sodass du Durchläufe
+zählst statt funktionierender Stücke.
+
+00:04:02.822 --> 00:04:07.469
+Das Wissen steckt nur im Chat, und die
+nächste Sitzung beginnt bei null.
+
+00:04:07.519 --> 00:04:12.167
+Schreibe die Fehler auf eine Karte und prüfe
+sie vor jeder neuen Charge.
+
+00:04:13.442 --> 00:04:18.003
+Die erste fertige Charge ist dein Maßstab,
+nicht der Umfang deines Plans.
+
+00:04:18.053 --> 00:04:21.098
+Gemessen wird, ob ein Stück durch das Gate
+kommt.
+
+00:04:21.148 --> 00:04:23.498
+Erst dann lohnt sich die zweite Linie.
+
+00:04:23.548 --> 00:04:31.015
+Ein bestandener Gate-Lauf zeigt dir mehr als
+jede Planung auf dem Papier, denn er
+beweist, dass die Kette funktioniert.
+
+00:04:31.065 --> 00:04:35.752
+Feiere diesen Schritt bewusst, denn er ist
+die Grundlage für alles Weitere.
+
+00:04:37.025 --> 00:04:39.635
+Der Abschluss-Audit prüft fünf Fragen.
+
+00:04:39.685 --> 00:04:43.975
+Erstens: Gibt es eine Linie mit Auftrag,
+Rohstoff und Ausgabe?
+
+00:04:44.025 --> 00:04:49.855
+Zweitens: Stoppt ein Fehler die Linie, oder
+fällt er nur auf, wenn jemand hinschaut?
+
+00:04:49.905 --> 00:04:54.615
+Drittens: Kann eine neue Sitzung mit der
+Handoff-Datei weitermachen?
+
+00:04:54.665 --> 00:05:00.005
+Viertens: Lässt sich ein Lauf mit Eingabe,
+Ausgabe und Prüfsumme wiederholen?
+
+00:05:00.055 --> 00:05:04.905
+Fünftens: Kennst du Ausschuss und
+Durchlaufzeit deiner letzten Charge?
+
+00:05:04.955 --> 00:05:10.365
+Ein Nein ist kein Urteil über dich, sondern
+der Auftrag für die nächste Woche.
+
+00:05:11.650 --> 00:05:13.277
+Drei Zahlen zeigen den Start.
+
+00:05:13.327 --> 00:05:18.077
+Die erste Zahl zählt die Tage, bis ein Stück
+komplett durch die Linie gelaufen ist.
+
+00:05:18.127 --> 00:05:23.745
+Die zweite zählt die Läufe, bis die Prüfung
+ein Stück freigibt, ohne dass du nachbessern
+musstest.
+
+00:05:23.795 --> 00:05:29.181
+Die dritte misst die Minuten, bis du nach
+einer Pause wieder arbeitest, mit oder ohne
+Handoff.
+
+00:05:29.231 --> 00:05:33.750
+Zähle nur, was die Linie wirklich verlassen
+hat, nicht, was du angefangen hast.
+
+00:05:35.025 --> 00:05:35.516
+Jetzt du.
+
+00:05:35.566 --> 00:05:41.109
+Schritt eins: Wähle eine Aufgabe, die du
+schon mehrmals gemacht hast und die sich
+wiederholt.
+
+00:05:41.159 --> 00:05:46.701
+Schritt zwei: Trage Ziel, Regelteil, Liste
+und Abnahmekriterien in deine
+Auftragsvorlage ein.
+
+00:05:46.751 --> 00:05:50.971
+Schritt drei: Lege drei Prüfpunkte fest, die
+jedes Stück bestehen muss.
+
+00:05:51.021 --> 00:05:55.301
+Schritt vier: Erstelle die Handoff-Datei mit
+Stand und nächstem Schritt.
+
+00:05:55.351 --> 00:06:01.675
+Schritt fünf: Lass die Linie einmal komplett
+laufen, prüfe das Ergebnis am Gate und
+notiere den Ausschuss.

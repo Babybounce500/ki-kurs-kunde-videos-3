@@ -1,0 +1,292 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:02.167
+Willkommen zum Modul Logistik.
+
+00:00:02.217 --> 00:00:05.863
+Hier geht es um den letzten Teil der Linie:
+die Auslieferung.
+
+00:00:05.913 --> 00:00:16.465
+Du lernst, warum ein Klick auf
+Veröffentlichen nicht reicht, wie eine
+Auslieferungskette aufgebaut ist und wie du
+prüfst, ob die richtige Version wirklich
+beim Nutzer ankommt.
+
+00:00:16.515 --> 00:00:22.160
+Außerdem siehst du typische Fehlerbilder und
+ein Größen-Budget, das Überraschungen
+verhindert.
+
+00:00:23.442 --> 00:00:25.631
+Ein Deploy wirkt wie ein Klick.
+
+00:00:25.681 --> 00:00:35.309
+In Wahrheit ist es eine Kette: Die Änderung
+wird gebaut, geprüft, übertragen,
+abgewartet, live kontrolliert und erst dann
+freigegeben.
+
+00:00:35.359 --> 00:00:37.403
+Jeder Schritt kann scheitern.
+
+00:00:37.453 --> 00:00:42.170
+Nur wer die Kette bewusst aufbaut, fängt
+Fehler vor dem Nutzer ab.
+
+00:00:42.220 --> 00:00:46.792
+Der Klick ist also nur ein Schritt in der
+Mitte, nicht das Ende.
+
+00:00:48.067 --> 00:00:51.749
+Die Kette hat sechs Schritte, die nicht
+übersprungen werden.
+
+00:00:51.799 --> 00:00:57.408
+Zuerst der Build, der aus den Quellen ein
+fertiges Paket mit fester Versionsnummer
+erzeugt.
+
+00:00:57.458 --> 00:01:00.580
+Dann die Prüfung, bei der ein Rot die Kette
+stoppt.
+
+00:01:00.630 --> 00:01:04.001
+Danach der Push, der nur den geprüften Stand
+überträgt.
+
+00:01:04.051 --> 00:01:09.474
+Warten heißt, dem Hosting Zeit zu geben, bis
+die neue Version wirklich ausgeliefert ist.
+
+00:01:09.524 --> 00:01:11.837
+Dann folgen Live-Prüfung und Freigabe.
+
+00:01:13.108 --> 00:01:16.159
+Ein paar Begriffe machen die Kette
+verständlich.
+
+00:01:16.209 --> 00:01:22.102
+Die Version ist eine feste Kennung, die im
+Paket steckt und auf der Seite prüfbar sein
+muss.
+
+00:01:22.152 --> 00:01:28.175
+Ein Cache ist ein Zwischenspeicher, der alte
+Dateien ausliefert, wenn er nicht erneuert
+wurde.
+
+00:01:28.225 --> 00:01:34.377
+Rückverfolgbarkeit bedeutet, dass du
+jederzeit weißt, welcher Stand live ist und
+woher er kommt.
+
+00:01:34.427 --> 00:01:38.188
+Ein Rollback ist der Rückweg zur letzten
+geprüften Version.
+
+00:01:39.442 --> 00:01:44.916
+Die Live-Prüfung ist die Stelle, an der sich
+zeigt, ob eine Linie ehrlich arbeitet.
+
+00:01:44.966 --> 00:01:48.644
+Ein Skript liest die Versionsnummer aus der
+Build-Datei.
+
+00:01:48.694 --> 00:01:52.105
+Danach holt es dieselbe Nummer von der
+echten Seite.
+
+00:01:52.155 --> 00:01:55.366
+Stimmt sie nicht überein, wird nicht
+freigegeben.
+
+00:01:55.416 --> 00:01:57.363
+Das Beispiel ist bewusst kurz.
+
+00:01:57.413 --> 00:02:04.152
+Wichtig ist das Prinzip: Erreichbarkeit
+allein beweist nichts, nur die richtige
+Version beweist etwas.
+
+00:02:05.442 --> 00:02:06.930
+Vergleichen wir zwei Wege.
+
+00:02:06.980 --> 00:02:11.720
+Beim direkten Push geht die Änderung schnell
+nach draußen, aber Fehler gehen mit.
+
+00:02:11.770 --> 00:02:14.972
+Niemand weiß danach sicher, welche Version
+gerade lief.
+
+00:02:15.022 --> 00:02:21.536
+Beim Gate muss die Änderung erst Tests und
+Versionsnachweis bestehen, und nach dem Push
+folgt die Live-Prüfung.
+
+00:02:21.586 --> 00:02:25.026
+Das dauert etwas länger, aber die Freigabe
+ist nachweisbar.
+
+00:02:25.076 --> 00:02:28.692
+Ein Rot bei den Tests stoppt die Linie,
+bevor etwas live geht.
+
+00:02:28.742 --> 00:02:32.122
+Ein Rot bei der Live-Prüfung löst sofort den
+Rollback aus.
+
+00:02:33.400 --> 00:02:36.000
+Drei Fehlerbilder kommen immer wieder vor.
+
+00:02:36.050 --> 00:02:41.994
+Eine große Datei sprengt ein Limit, der Push
+hängt oder scheitert, und der Stand bleibt
+unklar.
+
+00:02:42.044 --> 00:02:48.178
+Ein alter Cache zeigt dem Browser weiterhin
+die vorige Version, obwohl du schon
+ausgeliefert hast.
+
+00:02:48.228 --> 00:02:54.740
+Ein Push ohne Prüfung ist der Klick, der zu
+früh kam: Der Fehler ist live, bevor ihn
+jemand gesehen hat.
+
+00:02:56.025 --> 00:02:58.771
+Bevor du baust, lege ein Größen-Budget fest.
+
+00:02:58.821 --> 00:03:06.270
+Die Plattform setzt Grenzen für einzelne
+Dateien und für das Repository, also den
+Projektspeicher mit allen Versionen.
+
+00:03:06.320 --> 00:03:11.100
+Große Bilder oder Videos gehören in einen
+eigenen Speicher, nicht ins Paket.
+
+00:03:11.150 --> 00:03:14.531
+Das Build-Ergebnis enthält nur, was
+ausgeliefert wird.
+
+00:03:14.581 --> 00:03:17.391
+Quellen, Tests und Schlüssel bleiben
+draußen.
+
+00:03:17.441 --> 00:03:20.505
+Eine Laufzeit-Grenze stoppt Schritte, die
+hängen.
+
+00:03:21.775 --> 00:03:24.042
+Ein Spiel geht live in drei Schritten.
+
+00:03:24.092 --> 00:03:29.468
+Zuerst wird es in eine statische Fassung
+exportiert, also in Dateien ohne eigenen
+Server.
+
+00:03:29.518 --> 00:03:34.345
+Dann geht die Fassung per Git auf das
+Hosting, nachdem die Prüfung gelaufen ist.
+
+00:03:34.395 --> 00:03:39.710
+Zum Schluss ruft ein Skript die Seite ab und
+vergleicht die Version mit der Build-Datei.
+
+00:03:39.760 --> 00:03:44.405
+Ohne Server gibt es weniger zu pflegen, aber
+die Live-Prüfung bleibt Pflicht.
+
+00:03:45.692 --> 00:03:52.047
+Offline-Apps arbeiten mit einem Service
+Worker, einem Hintergrundskript, das Dateien
+zwischenspeichert.
+
+00:03:52.097 --> 00:03:56.773
+Damit ein Update ankommt, braucht jede neue
+Version einen neuen Cache-Namen.
+
+00:03:56.823 --> 00:04:02.494
+Die App kann dem Nutzer einen Update-Hinweis
+zeigen und die neue Version kontrolliert
+laden.
+
+00:04:02.544 --> 00:04:08.712
+Und du brauchst einen Notausgang, um den
+Cache gezielt zu leeren, falls eine Version
+fehlerhaft ist.
+
+00:04:09.983 --> 00:04:11.586
+Das Fehlerbild ist tückisch.
+
+00:04:11.636 --> 00:04:15.956
+Ein Push kann fehlerfrei durchlaufen und
+trotzdem die alte Version zeigen.
+
+00:04:16.006 --> 00:04:19.616
+Ohne Live-Prüfung erfährst du das erst, wenn
+jemand nachfragt.
+
+00:04:19.666 --> 00:04:23.631
+Dann suchst du im falschen Stand, statt den
+richtigen zu reparieren.
+
+00:04:23.681 --> 00:04:28.473
+Die Lösung ist einfach, aber sie muss fest
+in der Kette stehen, nicht nur im Kopf.
+
+00:04:29.733 --> 00:04:33.391
+Drei Kennzahlen zeigen, wie gut deine
+Auslieferung funktioniert.
+
+00:04:33.441 --> 00:04:38.085
+Die Zeit bis live misst den Weg vom Start
+des Builds bis zur bestätigten Version.
+
+00:04:38.135 --> 00:04:42.836
+Die Fehlerquote beim Deploy zeigt, wie oft
+du zurückrollen oder nachbessern musst.
+
+00:04:42.886 --> 00:04:45.328
+Ungeprüfte Pushes sollten gegen null gehen.
+
+00:04:45.378 --> 00:04:50.253
+Schreib jede Auslieferung in ein
+Messprotokoll, sonst bleibt die Zahl eine
+Schätzung.
+
+00:04:51.525 --> 00:04:52.045
+Jetzt du.
+
+00:04:52.095 --> 00:04:53.944
+Lege deine Push-Checkliste an.
+
+00:04:53.994 --> 00:04:57.868
+Erhöhe zuerst die Versionsnummer, bevor du
+den Build startest.
+
+00:04:57.918 --> 00:05:01.539
+Lass Tests und das Gate laufen und höre bei
+einem Rot auf.
+
+00:05:01.589 --> 00:05:05.337
+Übertrage nur den geprüften Stand und
+notiere den Zeitpunkt.
+
+00:05:05.387 --> 00:05:10.211
+Rufe danach die Seite ab, vergleiche die
+Version und teste eine Kernfunktion.
+
+00:05:10.261 --> 00:05:12.806
+Passt alles, ist die Auslieferung fertig.
+
+00:05:12.856 --> 00:05:17.870
+Sonst rollst du zurück, indem du den letzten
+geprüften Stand erneut auslieferst.
+
+00:05:17.920 --> 00:05:21.035
+Notiere diesen Weg, bevor du das erste Mal
+pushst.

@@ -1,0 +1,260 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.574
+Willkommen zum Modul Die
+Ein-Personen-Software-Fabrik.
+
+00:00:03.624 --> 00:00:14.260
+Du lernst in diesen Minuten, warum sich
+Software heute wie in einer kleinen Fabrik
+bauen lässt, welche Rollen dabei bei dir
+bleiben und wie du deinen eigenen Reifegrad
+einordnest.
+
+00:00:14.310 --> 00:00:20.170
+Es geht nicht ums Programmieren, sondern ums
+Steuern eines Prozesses, der viele
+Ergebnisse erzeugt.
+
+00:00:21.442 --> 00:00:25.847
+Software entsteht heute nicht mehr nur durch
+handwerkliches Programmieren.
+
+00:00:25.897 --> 00:00:31.868
+Sie entsteht in Produktionssystemen, die aus
+Aufträgen, Maschinen, Prüfungen und
+Freigaben bestehen.
+
+00:00:31.918 --> 00:00:37.587
+Eine Person ohne Informatik-Ausbildung kann
+damit viel erreichen, wenn sie den Prozess
+steuert.
+
+00:00:37.637 --> 00:00:44.752
+Der eigentliche Engpass ist deshalb nicht
+das Codieren, sondern das genaue
+Beschreiben, das Prüfen und das Entscheiden.
+
+00:00:46.025 --> 00:00:48.124
+Stell dir zwei Arbeitsweisen vor.
+
+00:00:48.174 --> 00:00:54.180
+Beim Handwerk baut ein Experte ein einzelnes
+Ding, und seine Qualität hängt an seinem
+Können.
+
+00:00:54.230 --> 00:01:00.431
+In einer Fabrik baut ein Prozess viele
+Dinge, und die Qualität entsteht durch
+Prüfung im Ablauf.
+
+00:01:00.481 --> 00:01:05.967
+Wissen liegt dann nicht mehr nur im Kopf,
+sondern in Dateien, Vorlagen und Übergaben.
+
+00:01:06.017 --> 00:01:10.525
+Genau dieser Wechsel macht aus einer Idee
+ein wiederholbares Ergebnis.
+
+00:01:11.817 --> 00:01:14.055
+In jeder Linie gibt es drei Rollen.
+
+00:01:14.105 --> 00:01:18.305
+Der Auftraggeber sagt, was entstehen soll
+und woran man es misst.
+
+00:01:18.355 --> 00:01:24.385
+Die Fabrikleitung steuert den Ablauf,
+entscheidet über Freigaben und trägt die
+Verantwortung.
+
+00:01:24.435 --> 00:01:28.635
+Die Maschinen, also Modelle und Agenten,
+führen die Aufträge aus.
+
+00:01:28.685 --> 00:01:34.977
+Wenn du diese Rollen sauber trennst, weißt
+du immer, wer gerade entscheidet und wer nur
+ausführt.
+
+00:01:36.233 --> 00:01:39.774
+Nicht jede Entscheidung braucht dich in
+jedem Schritt.
+
+00:01:39.824 --> 00:01:46.757
+Eine Maschine darf allein Entwürfe
+schreiben, Testläufe starten und Dateien in
+der eigenen Linie anlegen.
+
+00:01:46.807 --> 00:01:52.344
+Veröffentlichen, mit Daten umgehen oder neue
+Ziele festlegen braucht deine Freigabe.
+
+00:01:52.394 --> 00:01:55.669
+Schreibe diese Matrix auf, bevor eine Linie
+läuft.
+
+00:01:55.719 --> 00:01:59.393
+Dann muss niemand im Nachhinein raten, wer
+etwas durfte.
+
+00:02:00.650 --> 00:02:02.728
+Eine Fabrik wächst in Stufen.
+
+00:02:02.778 --> 00:02:07.938
+Auf Stufe L null gibt es einen Prompt und
+ein Ergebnis ohne Gedächtnis.
+
+00:02:07.988 --> 00:02:12.268
+Auf L eins werden Prompts gesammelt und
+Ergebnisse geprüft.
+
+00:02:12.318 --> 00:02:15.790
+Auf L zwei gibt es Vorlagen und
+Übergabedateien.
+
+00:02:15.840 --> 00:02:23.789
+Ab L drei kommen Prüfgates hinzu, also feste
+Stoppstellen, dazu Batches, also Läufe
+vieler Stücke auf einmal.
+
+00:02:23.839 --> 00:02:32.008
+L vier bringt einen Betrieb mit Wächter,
+einem Prozess, der Hänger erkennt, und L
+fünf verbindet mehrere Linien.
+
+00:02:32.058 --> 00:02:34.650
+Jede Stufe baut auf der vorigen auf.
+
+00:02:35.900 --> 00:02:44.633
+Drei Dinge bleiben immer bei dir: die
+Auswahl dessen, was gebaut wird, die
+Freigabe vor einer Veröffentlichung und die
+Verantwortung für das Ergebnis.
+
+00:02:44.683 --> 00:02:49.258
+Eine Maschine darf vorbereiten, aber sie
+darf nicht entscheiden, was live geht.
+
+00:02:49.308 --> 00:02:53.181
+Lege außerdem fest, welche Fehler auf keinen
+Fall passieren dürfen.
+
+00:02:53.231 --> 00:02:56.050
+Diese Grenze ist das Fundament der ganzen
+Fabrik.
+
+00:02:57.317 --> 00:02:59.966
+Wie erkennst du, dass die Fabrik besser
+wird?
+
+00:03:00.016 --> 00:03:04.404
+Nimm die Kennzahl mit dem Anteil
+menschlicher Eingriffe je fertigem Stück.
+
+00:03:04.454 --> 00:03:08.963
+Sinkt er, nehmen dir die Maschinen Arbeit
+ab, ohne dass die Qualität leidet.
+
+00:03:09.013 --> 00:03:12.322
+Ergänze die Durchlaufzeit von der Idee bis
+zur Freigabe.
+
+00:03:12.372 --> 00:03:18.079
+Die dritte Zahl ist der Anteil der Stücke,
+die die Prüfung schon beim ersten Durchlauf
+bestehen.
+
+00:03:18.129 --> 00:03:20.719
+In der Fertigung heißt sie First-Pass-Yield.
+
+00:03:20.769 --> 00:03:24.917
+Messen statt schätzen ist die einfachste
+Regel, um ehrlich zu bleiben.
+
+00:03:26.192 --> 00:03:27.777
+Drei typische Fehlbilder.
+
+00:03:27.827 --> 00:03:32.549
+Erstens: Wer jedes Stück selbst baut, bleibt
+Handwerker und wächst nicht.
+
+00:03:32.599 --> 00:03:37.322
+Zweitens: Wer nichts prüft, produziert
+Ausschuss, der erst spät auffällt.
+
+00:03:37.372 --> 00:03:43.534
+Drittens: Wer Entscheidungen nur im
+Chat-Verlauf festhält, verliert sie beim
+nächsten Gespräch.
+
+00:03:43.584 --> 00:03:49.222
+Vermeide alle drei, indem du Vorlagen,
+Prüfungen und Übergaben von Anfang an
+einplanst.
+
+00:03:50.483 --> 00:03:52.461
+Wie sieht das in der Praxis aus?
+
+00:03:52.511 --> 00:04:00.890
+In einer eigenen Fabrik entstand eine
+Familie von Spielen aus einem einzigen
+Auftrag mit festem Regelteil und einer Liste
+von Titeln.
+
+00:04:00.940 --> 00:04:04.693
+Eine Lern-App und ein Testgenerator folgen
+demselben Muster.
+
+00:04:04.743 --> 00:04:08.559
+Jede Linie hat einen Auftrag, eine Prüfung
+und eine Übergabe.
+
+00:04:08.609 --> 00:04:13.693
+Die Beispiele sind anonymisiert, das Muster
+lässt sich auf dein Thema übertragen.
+
+00:04:14.983 --> 00:04:18.322
+Bevor du eine Linie startest, beantworte
+vier Fragen.
+
+00:04:18.372 --> 00:04:21.391
+Was ist das Ergebnis, konkret und in einem
+Satz?
+
+00:04:21.441 --> 00:04:23.821
+Wer prüft es, und mit welchem Maßstab?
+
+00:04:23.871 --> 00:04:27.146
+Woran erkenne ich einen Fehler, bevor er
+teuer wird?
+
+00:04:27.196 --> 00:04:28.872
+Wer gibt das Ergebnis frei?
+
+00:04:28.922 --> 00:04:34.563
+Wenn du auf eine dieser Fragen keine klare
+Antwort hast, ist die Linie noch nicht
+bereit.
+
+00:04:35.817 --> 00:04:36.378
+Jetzt du.
+
+00:04:36.428 --> 00:04:42.963
+Wähle ein kleines Vorhaben, das du gerade
+planst, etwa ein Werkzeug für dich oder eine
+Lernhilfe.
+
+00:04:43.013 --> 00:04:49.955
+Trage darunter drei Rollen ein: was du
+vorgibst, was die Fabrikleitung prüft und
+was die Maschinen tun.
+
+00:04:50.005 --> 00:04:54.300
+Markiere jede Entscheidung als allein
+erlaubt oder mit Freigabe.
+
+00:04:54.350 --> 00:05:01.767
+Bestimme zum Schluss deinen Reifegrad von L
+null bis L fünf und schreibe auf, was für
+die nächste Stufe fehlt.

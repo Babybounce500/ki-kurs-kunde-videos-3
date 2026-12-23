@@ -1,0 +1,304 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.665
+Willkommen zum Modul Edit und Verbessern im
+Batch.
+
+00:00:03.715 --> 00:00:12.086
+Du lernst, wie eine Fabrik bestehende Stücke
+verbessert, statt sie neu zu bauen, und
+warum dafür zuerst eine Messung nötig ist.
+
+00:00:12.136 --> 00:00:18.452
+Du siehst den Verbesserungszyklus mit
+Messen, Hypothese, Batch-Änderung, Re-Audit
+und Vergleich.
+
+00:00:18.502 --> 00:00:26.210
+Außerdem lernst du Sicherung, Rollback und
+die ehrliche Restliste kennen, damit eine
+Verbesserung nie im Chaos endet.
+
+00:00:27.483 --> 00:00:32.081
+In der Fertigung heißt ein erneuter
+Durchgang Nacharbeit, englisch Rework.
+
+00:00:32.131 --> 00:00:35.662
+Sie ist teuer, weil sie Zeit und Material
+doppelt bindet.
+
+00:00:35.712 --> 00:00:37.986
+In der Software-Fabrik gilt dasselbe.
+
+00:00:38.036 --> 00:00:44.958
+Eine Änderung an vielen Dateien ist keine
+kleine Korrektur, sondern eine neue Charge,
+die durch die Linie muss.
+
+00:00:45.008 --> 00:00:51.993
+Wer sie als Kleinigkeit behandelt,
+produziert neue Fehler, die später niemand
+mehr auf die Änderung zurückführt.
+
+00:00:53.275 --> 00:00:57.345
+Der Zyklus hat fünf Schritte, und jeder baut
+auf dem vorigen auf.
+
+00:00:57.395 --> 00:01:03.112
+Zuerst misst du den Ist-Zustand, am besten
+mit demselben Gate, das auch die Freigabe
+prüft.
+
+00:01:03.162 --> 00:01:07.865
+Danach formulierst du eine Hypothese, also
+eine Vermutung über die Ursache.
+
+00:01:07.915 --> 00:01:12.365
+Die Batch-Änderung wendet eine Vorlage auf
+alle betroffenen Dateien an.
+
+00:01:12.415 --> 00:01:18.513
+Das Re-Audit prüft mit derselben Messung,
+nicht mit einer neuen, damit der Vergleich
+fair bleibt.
+
+00:01:18.563 --> 00:01:21.555
+Am Ende entscheidest du, ob die Änderung
+bleibt.
+
+00:01:22.817 --> 00:01:25.714
+Ein sicherer Batch besteht aus fünf
+Bausteinen.
+
+00:01:25.764 --> 00:01:31.232
+Die Sicherung ist der vollständige Stand vor
+der ersten Änderung, und sie ist dein Netz.
+
+00:01:31.282 --> 00:01:36.751
+Die Batch-Vorlage sorgt dafür, dass alle
+Dateien nach derselben Regel bearbeitet
+werden.
+
+00:01:36.801 --> 00:01:38.945
+Das Bug-Log hält jeden Fehler fest.
+
+00:01:38.995 --> 00:01:41.767
+Der Rollback beschreibt, wie du
+zurückkommst.
+
+00:01:41.817 --> 00:01:48.477
+Die Known Rough Edges sind eine Liste
+bekannter Schwächen, die offen bleiben,
+statt verschwiegen zu werden.
+
+00:01:49.733 --> 00:01:54.893
+Die Entscheidung zwischen Überschreiben und
+Versionieren ist wichtiger, als sie wirkt.
+
+00:01:54.943 --> 00:01:59.921
+Wer überschreibt, spart einen Schritt und
+verliert jede Möglichkeit, zurückzugehen.
+
+00:01:59.971 --> 00:02:07.008
+Wer versioniert, behält den alten Stand und
+vergleicht über einen Diff, also über die
+Zeilen, die sich unterscheiden.
+
+00:02:07.058 --> 00:02:11.067
+Das kostet am Anfang Aufwand, zahlt sich
+aber bei jedem Fehler aus.
+
+00:02:11.117 --> 00:02:14.823
+Die Regel lautet: Nichts wird ersetzt, bevor
+es gesichert ist.
+
+00:02:16.108 --> 00:02:19.828
+Bevor du einen Batch startest, legst du zwei
+Sicherungen an.
+
+00:02:19.878 --> 00:02:24.226
+Der erste Befehl kopiert den Ordner
+vollständig in einen Vorher-Stand.
+
+00:02:24.276 --> 00:02:29.253
+Der zweite packt ihn als Archiv, das du
+notieren und später wiederfinden kannst.
+
+00:02:29.303 --> 00:02:33.777
+Beide Schritte sind schnell erledigt und
+sparen im Fehlerfall viel Zeit.
+
+00:02:33.827 --> 00:02:46.218
+Notiere danach Datum, Kennung, Dateiname und
+Prüfsumme des Archivs im Protokoll, also
+einen Fingerabdruck der Datei, damit du den
+Stand auch in einem halben Jahr eindeutig
+findest und prüfen kannst.
+
+00:02:47.483 --> 00:02:50.806
+Die Falle heißt verbessert, obwohl niemand
+gemessen hat.
+
+00:02:50.856 --> 00:02:56.166
+Eine geänderte Datei liest sich oft
+freundlicher, und das fühlt sich nach
+Fortschritt an.
+
+00:02:56.216 --> 00:02:57.792
+Gefühl ist aber kein Beleg.
+
+00:02:57.842 --> 00:03:05.261
+Erst wenn der Score vor dem Batch vorliegt
+und nach dem Batch erneut gemessen wurde,
+weißt du, ob sich etwas verbessert hat.
+
+00:03:05.311 --> 00:03:11.103
+Ohne Vorher-Wert gibt es nichts zum
+Vergleichen, und dann lässt sich auch nichts
+zurückverfolgen.
+
+00:03:12.358 --> 00:03:15.316
+Vier Fehler kommen in Batches besonders oft
+vor.
+
+00:03:15.366 --> 00:03:20.140
+Der erste ist die fehlende Vorher-Messung,
+der Score liegt dann nirgends vor.
+
+00:03:20.190 --> 00:03:25.341
+Der zweite ist das Überschreiben ohne
+Sicherung, was jede Rückkehr unmöglich
+macht.
+
+00:03:25.391 --> 00:03:30.918
+Der dritte ist ein Batch ohne Dateiliste,
+bei dem niemand weiß, was genau geändert
+wurde.
+
+00:03:30.968 --> 00:03:38.938
+Der vierte ist die Regression, also eine
+neue Schwäche, die unbemerkt bleibt, weil
+niemand danach dieselbe Prüfung laufen
+lässt.
+
+00:03:40.192 --> 00:03:41.876
+Ein Beispiel aus der Praxis.
+
+00:03:41.926 --> 00:03:46.891
+Ein Audit für die Ansicht auf dem Handy fand
+dieselbe Schwäche in vielen Dateien.
+
+00:03:46.941 --> 00:03:54.816
+Statt jede Datei von Hand zu öffnen, gab es
+eine Batch-Vorlage, die laut eigener Doku
+auf rund sechzig Dateien angewendet wurde.
+
+00:03:54.866 --> 00:03:57.850
+Danach prüfte ein Re-Audit mit derselben
+Messung.
+
+00:03:57.900 --> 00:04:04.042
+So sollte es immer laufen: vorher sichern,
+nachher dieselbe Prüfung, Unbestätigtes in
+die Restliste.
+
+00:04:05.317 --> 00:04:07.670
+Nach einem Batch bleiben drei Dokumente.
+
+00:04:07.720 --> 00:04:14.517
+Das Bug-Log hält jeden Fehler fest, auch die
+bereits behobenen, damit später niemand
+dieselbe Stelle neu entdeckt.
+
+00:04:14.567 --> 00:04:19.803
+Die Restliste nennt Schwächen, die du
+bewusst nicht behoben hast, mit kurzer
+Begründung.
+
+00:04:19.853 --> 00:04:29.294
+Das Vorher-Nachher-Protokoll fasst zusammen,
+welcher Score vorher und nachher galt, wann
+der Lauf war, welches Modell half und welche
+Dateien betroffen waren.
+
+00:04:29.344 --> 00:04:31.937
+Zusammen ist das der Nachweis für den Batch.
+
+00:04:33.192 --> 00:04:35.836
+Zwei Kennzahlen entscheiden über jeden
+Batch.
+
+00:04:35.886 --> 00:04:40.684
+Die erste ist der Score-Gewinn, also der
+Unterschied zwischen Vorher und Nachher.
+
+00:04:40.734 --> 00:04:46.970
+Die zweite sind die Regressionen, das heißt
+Stücke, die nach der Änderung schlechter
+dastehen als vorher.
+
+00:04:47.020 --> 00:04:52.896
+Schon eine einzige neue Schwäche verlangt
+eine Entscheidung: beheben oder diese Datei
+zurücksetzen.
+
+00:04:52.946 --> 00:04:58.882
+Schreibe beide Zahlen in dasselbe Protokoll,
+dann siehst du sofort, ob die Änderung
+insgesamt trägt.
+
+00:05:00.150 --> 00:05:01.638
+Irgendwann musst du zurück.
+
+00:05:01.688 --> 00:05:03.974
+Der Rollback ist dafür ein fester Ablauf.
+
+00:05:04.024 --> 00:05:07.962
+Zuerst stoppst du jede weitere Änderung,
+damit nichts Neues dazukommt.
+
+00:05:08.012 --> 00:05:15.368
+Dann prüfst du das Archiv mit einer
+Prüfsumme, also einem Fingerabdruck der
+Datei, der mit der Notiz im Protokoll
+verglichen wird.
+
+00:05:15.418 --> 00:05:20.666
+Danach kopierst du die Vorher-Dateien zurück
+und ersetzt die betroffenen Dateien
+vollständig.
+
+00:05:20.716 --> 00:05:25.850
+Zum Schluss läuft das Gate erneut und
+bestätigt, dass der Ausgangswert wieder
+erreicht ist.
+
+00:05:27.108 --> 00:05:27.614
+Jetzt du.
+
+00:05:27.664 --> 00:05:33.231
+Nimm eine kleine Gruppe von Stücken, etwa
+fünf, und lass sie durch dieselbe Prüfung
+laufen.
+
+00:05:33.281 --> 00:05:34.342
+Notiere den Score.
+
+00:05:34.392 --> 00:05:39.527
+Schreibe eine Hypothese mit Ursache und der
+Liste der Dateien, die du ändern willst.
+
+00:05:39.577 --> 00:05:42.182
+Sichere den Ordner, bevor du etwas anfasst.
+
+00:05:42.232 --> 00:05:45.021
+Wende dann die Vorlage nur auf diese Liste
+an.
+
+00:05:45.071 --> 00:05:50.392
+Prüfe erneut mit derselben Messung und trage
+Gewinn und Regressionen ins Protokoll ein.
+
+00:05:50.442 --> 00:05:53.478
+Erst dann entscheidest du, ob die Änderung
+bleibt.

@@ -1,0 +1,286 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:02.986
+Willkommen zum Modul Wirtschaft der Fabrik.
+
+00:00:03.036 --> 00:00:15.065
+Du lernst, wie sich die Kosten einer
+KI-Fabrik zusammensetzen, welche vier
+Kennzahlen dir ein ehrliches Bild geben und
+warum der knappste Faktor oft nicht das
+Modell ist, sondern deine eigene Zeit.
+
+00:00:15.115 --> 00:00:19.295
+Am Ende kannst du eine Linie durchrechnen
+und ihren Engpass benennen.
+
+00:00:19.345 --> 00:00:21.380
+Los geht es mit der Grundrechnung.
+
+00:00:22.650 --> 00:00:25.209
+Eine Fabrik hat zwei Arten von Kosten.
+
+00:00:25.259 --> 00:00:33.515
+Fixkosten sind die Prozesse, die immer
+laufen, etwa das Pflegen der Vorlagen, die
+Gate-Regeln und die Gedächtnis-Dateien.
+
+00:00:33.565 --> 00:00:40.928
+Variable Kosten entstehen mit jedem
+Durchlauf: Modellaufrufe, Rechenzeit und
+Wiederholungen nach Nacharbeit.
+
+00:00:40.978 --> 00:00:47.724
+Der knappste Faktor ist jedoch fast immer
+die Zeit des Menschen, der auswählt,
+freigibt und haftet.
+
+00:00:47.774 --> 00:00:57.060
+Wer nur auf die Tokens schaut, also auf die
+Texteinheiten, nach denen Anbieter
+abrechnen, optimiert das Billige und
+übersieht das Teure.
+
+00:00:58.317 --> 00:01:00.956
+Vier Kennzahlen bilden die Grundlage.
+
+00:01:01.006 --> 00:01:08.005
+Erstens die Kosten pro Stück: alle Läufe
+inklusive Nacharbeit, geteilt durch die
+fertigen Stücke.
+
+00:01:08.055 --> 00:01:12.293
+Zweitens die Zeit pro Stück, von der Idee
+bis zur Freigabe.
+
+00:01:12.343 --> 00:01:18.470
+Drittens die menschlichen Minuten, die du
+für Auswahl, Prüfung und Freigabe brauchst.
+
+00:01:18.520 --> 00:01:24.284
+Viertens der Ausschuss, also der Anteil der
+Stücke, die die Linie nicht besteht.
+
+00:01:24.334 --> 00:01:30.461
+Die ersten drei beziehen sich auf fertige
+Stücke, der Ausschuss auf alle gestarteten.
+
+00:01:30.511 --> 00:01:32.787
+Nur so bleiben sie vergleichbar.
+
+00:01:34.067 --> 00:01:35.834
+So rechnest du die Kosten.
+
+00:01:35.884 --> 00:01:43.661
+Schritt eins: Zähle, welche Aufgaben in
+welcher Rolle laufen, also als Architekt,
+Umsetzer, Routine oder Prüfer.
+
+00:01:43.711 --> 00:01:47.923
+Schritt zwei: Miss pro Lauf den Verbrauch
+und die Rechenzeit.
+
+00:01:47.973 --> 00:01:53.863
+Schritt drei: Multipliziere den Verbrauch
+jeder Rolle mit dem Tarif deines Anbieters.
+
+00:01:53.913 --> 00:01:59.174
+Schritt vier: Rechne die Nacharbeit mit ein,
+nicht nur den ersten Durchlauf.
+
+00:01:59.224 --> 00:02:03.297
+Schritt fünf: Teile das Ergebnis durch die
+fertigen Stücke.
+
+00:02:04.567 --> 00:02:06.959
+Der Vergleich zeigt den Unterschied.
+
+00:02:07.009 --> 00:02:10.622
+Fixkosten fallen an, ob ein Stück entsteht
+oder nicht.
+
+00:02:10.672 --> 00:02:15.099
+Sie lohnen sich, wenn viele Stücke über
+dieselben Vorlagen laufen.
+
+00:02:15.149 --> 00:02:21.000
+Variable Kosten wachsen mit jedem Durchlauf,
+und jede Nacharbeit verursacht sie erneut.
+
+00:02:21.050 --> 00:02:26.969
+Eine Vorlage, die einmal sauber steht, senkt
+die variablen Kosten jedes weiteren Stücks.
+
+00:02:27.019 --> 00:02:31.107
+Eine Linie ohne Gate erzeugt dagegen ständig
+neue Nacharbeit.
+
+00:02:32.358 --> 00:02:34.398
+Probiere die vier Hebel selbst aus.
+
+00:02:34.448 --> 00:02:41.383
+Der Rechner auf dieser Folie arbeitet mit
+frei gewählten Beispielwerten in
+Kosteneinheiten, nicht mit echten Preisen.
+
+00:02:41.433 --> 00:02:46.876
+Stell zuerst ein, wie viele Stücke du
+startest und wie viele davon in die
+Nacharbeit müssen.
+
+00:02:46.926 --> 00:02:53.025
+Ändere dann die Modellwahl, schalte den
+Batch-Tarif ein oder aus und nimm eine
+bestehende Vorlage dazu.
+
+00:02:53.075 --> 00:02:57.025
+Du siehst sofort, welcher Hebel den
+Stückpreis am stärksten bewegt.
+
+00:02:57.075 --> 00:03:00.548
+Deine echten Werte kommen nur aus deinem
+eigenen Protokoll.
+
+00:03:01.817 --> 00:03:05.185
+Die Kennzahlen lassen sich in wenigen Zeilen
+festhalten.
+
+00:03:05.235 --> 00:03:06.895
+Der Code zeigt vier Formeln.
+
+00:03:06.945 --> 00:03:11.290
+Die ersten drei teilen durch dieselbe Zahl,
+nämlich die fertigen Stücke.
+
+00:03:11.340 --> 00:03:15.990
+Der Ausschuss ist dagegen eine Quote aus
+verworfenen und gestarteten Stücken.
+
+00:03:16.040 --> 00:03:22.155
+Wer die Nenner mischt, vergleicht Äpfel mit
+Birnen und bekommt eine schöne Zahl, die
+nichts bedeutet.
+
+00:03:22.205 --> 00:03:25.757
+Deshalb steht über jeder Formel ein Satz,
+was gezählt wird.
+
+00:03:27.025 --> 00:03:29.300
+Bevor du baust, prüfe den Wert.
+
+00:03:29.350 --> 00:03:32.225
+Erstens: Wer nutzt das Stück, und wozu?
+
+00:03:32.275 --> 00:03:36.350
+Zweitens: Wie viel Zeit kosten Bau, Prüfung
+und Pflege?
+
+00:03:36.400 --> 00:03:39.875
+Drittens: Taugt die Vorlage für mehrere
+Stücke?
+
+00:03:39.925 --> 00:03:45.725
+Eine Linie mit klarem Nutzen und
+wiederholbarem Ablauf ist meist den Bau
+wert.
+
+00:03:45.775 --> 00:03:52.550
+Eine einmalige Spielerei mit hohem Aufwand
+lohnt sich selten, auch wenn sie reizvoll
+wirkt.
+
+00:03:52.600 --> 00:03:58.625
+Schreibe die drei Antworten auf, bevor du
+die erste Zeile des Auftrags schreibst.
+
+00:03:59.900 --> 00:04:02.099
+Drei Fehlerbilder treiben die Kosten.
+
+00:04:02.149 --> 00:04:06.961
+Erstens: Man optimiert den Aufruf, obwohl
+die Nacharbeit der größere Posten ist.
+
+00:04:07.011 --> 00:04:14.497
+Zweitens: Man unterschätzt die Menschenzeit,
+die in Freigabe und Haftung steckt, und die
+in keiner Aufrufrechnung auftaucht.
+
+00:04:14.547 --> 00:04:18.509
+Drittens: Der Ausschuss bleibt unsichtbar,
+weil niemand ihn zählt.
+
+00:04:18.559 --> 00:04:24.100
+Alle drei lassen sich mit einem einfachen
+Protokoll sichtbar machen, bevor sie teuer
+werden.
+
+00:04:25.358 --> 00:04:27.523
+Vier Aufgaben bleiben immer bei dir.
+
+00:04:27.573 --> 00:04:30.784
+Du wählst aus, welche Stücke überhaupt
+gebaut werden.
+
+00:04:30.834 --> 00:04:35.029
+Du gibst jedes Stück frei, nachdem Gate und
+Stichprobe gelaufen sind.
+
+00:04:35.079 --> 00:04:38.228
+Du trägst die Haftung für Inhalt, Rechte und
+Folgen.
+
+00:04:38.278 --> 00:04:44.319
+Und du entscheidest, ob eine Nacharbeit
+wirklich besser ist, gemessen am Score und
+nicht am Gefühl.
+
+00:04:44.369 --> 00:04:48.318
+Ein Modell kann viel übernehmen, diese vier
+Entscheidungen nicht.
+
+00:04:49.608 --> 00:04:54.256
+Make or Buy fragt: Nutze ich eine bestehende
+Vorlage oder baue ich neu?
+
+00:04:54.306 --> 00:05:02.858
+Eine geprüfte Vorlage spart Bau und
+Testzeit, passt aber nur, wenn der
+Anwendungsfall ähnlich ist, und sie braucht
+eine Anpassung.
+
+00:05:02.908 --> 00:05:07.887
+Neu bauen passt genau, kostet aber Bau, Gate
+und Pflege bei jedem Durchlauf.
+
+00:05:07.937 --> 00:05:12.850
+Die Entscheidung hängt an zwei Fragen: Passt
+die Vorlage ohne großen Umbau?
+
+00:05:12.900 --> 00:05:16.158
+Und rechtfertigt der Mehrwert die laufende
+Pflege?
+
+00:05:17.442 --> 00:05:17.976
+Jetzt du.
+
+00:05:18.026 --> 00:05:22.516
+Schritt eins: Wähle eine Aufgabe, die du
+schon mehrmals gelaufen bist.
+
+00:05:22.566 --> 00:05:27.316
+Schritt zwei: Notiere für drei Läufe
+Verbrauch, Zeit, Minuten und Ausgang.
+
+00:05:27.366 --> 00:05:32.505
+Schritt drei: Zähle die verworfenen Stücke
+und teile sie durch alle gestarteten.
+
+00:05:32.555 --> 00:05:38.602
+Schritt vier: Rechne Kosten, Zeit und
+Minuten pro fertigem Stück mit einem
+gemeinsamen Nenner.
+
+00:05:38.652 --> 00:05:45.932
+Schritt fünf: Benenne den Engpass, also den
+Schritt mit der meisten Zeit, und setze dort
+die nächste Änderung an.

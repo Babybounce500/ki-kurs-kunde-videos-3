@@ -1,0 +1,273 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:02.952
+Willkommen zum Modul Reproduzierbarkeit.
+
+00:00:03.002 --> 00:00:10.692
+Du lernst, wie du Läufe so festhältst, dass
+sie jemand anderes oder du selbst in einem
+Jahr noch nachvollziehen kannst.
+
+00:00:10.742 --> 00:00:14.074
+Es geht um Manifeste, Run-Ordner und
+Messprotokolle.
+
+00:00:14.124 --> 00:00:22.530
+Am Ende kannst du sagen, ob ein Ergebnis
+wirklich besser ist oder nur gut aussieht,
+und du baust deinen ersten eigenen
+Lauf-Beleg.
+
+00:00:23.817 --> 00:00:28.343
+Reproduzierbar ist, was ein Fremder mit
+denselben Eingaben wiederholen kann.
+
+00:00:28.393 --> 00:00:31.836
+Das ist mehr als ein Ergebnis, das heute
+funktioniert hat.
+
+00:00:31.886 --> 00:00:37.255
+Hat es gestern funktioniert, ist das in
+einer Fabrik kein Beweis, sondern eine
+Erinnerung.
+
+00:00:37.305 --> 00:00:43.277
+Reproduzierbarkeit macht aus einem Erfolg
+einen Prozess, den du jederzeit abrufen und
+prüfen kannst.
+
+00:00:44.567 --> 00:00:46.824
+Jeder Lauf hinterlässt drei Dinge.
+
+00:00:46.874 --> 00:00:52.184
+Die Spec ist die Eingabe: Was sollte
+entstehen, mit welchen Regeln und Quellen?
+
+00:00:52.234 --> 00:00:56.527
+Das Result ist die Ausgabe, also was
+tatsächlich entstanden ist.
+
+00:00:56.577 --> 00:01:04.262
+Das Manifest ist der Beleg: Welche Dateien,
+welche Prüfsummen, welches Modell und welche
+Version steckten im Lauf?
+
+00:01:04.312 --> 00:01:09.487
+Erst alle drei zusammen erlauben es, einen
+Lauf zu prüfen und zu wiederholen.
+
+00:01:10.775 --> 00:01:15.997
+Der Run-Ordner ist die Charge, also die
+Sammlung aller Teile eines Durchlaufs.
+
+00:01:16.047 --> 00:01:20.999
+Er enthält die Spec, das Result, das
+Manifest und ein Protokoll des Laufs.
+
+00:01:21.049 --> 00:01:26.947
+Alles, was zu einem Lauf gehört, liegt an
+einer Stelle, mit eindeutigem Namen und
+Datum.
+
+00:01:26.997 --> 00:01:37.085
+Wer nach zwei Monaten fragt, woher eine
+Datei stammt, findet die Antwort im Ordner
+und nicht im Gedächtnis eines Menschen oder
+im Verlauf eines Chats.
+
+00:01:38.358 --> 00:01:41.743
+Ein Manifest ist eine kurze,
+maschinenlesbare Liste.
+
+00:01:41.793 --> 00:01:46.765
+Es nennt den Lauf, seine Eingabe und die
+Prüfsummen von Eingabe und Ausgabe.
+
+00:01:46.815 --> 00:01:49.341
+Das Beispiel ist bewusst kurz gehalten.
+
+00:01:49.391 --> 00:01:56.212
+Entscheidend ist nicht das Format, sondern
+dass alle Angaben da sind, die jemand zum
+Nachprüfen braucht.
+
+00:01:56.262 --> 00:01:59.978
+Ein Manifest, das nur im Kopf existiert,
+hilft niemandem.
+
+00:02:01.233 --> 00:02:03.983
+Der Unterschied zwischen Gefühl und Beleg.
+
+00:02:04.033 --> 00:02:07.517
+Ohne Protokoll sagt man: Die neue Version
+ist besser.
+
+00:02:07.567 --> 00:02:13.985
+Mit Protokoll steht da, was gemessen wurde,
+wie oft, mit welchem Modell und mit welchem
+Ergebnis.
+
+00:02:14.035 --> 00:02:18.452
+Erst der zweite Satz ist eine Aussage, die
+ein anderer prüfen kann.
+
+00:02:18.502 --> 00:02:22.653
+Im Zweifel gilt: Was nicht protokolliert
+ist, ist nicht belegt.
+
+00:02:23.942 --> 00:02:26.645
+Ein Messprotokoll beantwortet vier Fragen.
+
+00:02:26.695 --> 00:02:28.480
+Erstens: Wie wurde gemessen?
+
+00:02:28.530 --> 00:02:30.839
+Zweitens: Unter welchen Bedingungen?
+
+00:02:30.889 --> 00:02:33.133
+Drittens: Wie oft wurde wiederholt?
+
+00:02:33.183 --> 00:02:34.772
+Viertens: Was kam heraus?
+
+00:02:34.822 --> 00:02:38.442
+Schreibe die Antworten auf, bevor du die
+Zahl anschaust.
+
+00:02:38.492 --> 00:02:42.571
+So kann ein Kollege deine Zahl später
+genauso verstehen wie du.
+
+00:02:42.621 --> 00:02:48.142
+So verführt dich das Ergebnis nicht dazu,
+die Methode nachträglich passend zu machen.
+
+00:02:49.400 --> 00:02:52.187
+Die Prüfsumme ist der Fingerabdruck einer
+Datei.
+
+00:02:52.237 --> 00:02:57.507
+Das Verfahren S H A
+zweihundertsechsundfünfzig berechnet aus dem
+Inhalt einen festen Wert.
+
+00:02:57.557 --> 00:03:01.468
+Ändert sich ein einziges Zeichen, ändert
+sich der Wert vollständig.
+
+00:03:01.518 --> 00:03:07.024
+So erkennst du, ob ein Export, ein Upload
+oder eine Kopie noch identisch mit dem
+Original ist.
+
+00:03:07.074 --> 00:03:09.270
+Du musst die Datei dafür nicht öffnen.
+
+00:03:10.525 --> 00:03:14.492
+Das klingt hart, ist aber die wichtigste
+Regel dieses Moduls.
+
+00:03:14.542 --> 00:03:19.036
+Hersteller nennen Zahlen, und Modelle nennen
+Zahlen über sich selbst.
+
+00:03:19.086 --> 00:03:21.868
+Beides ist ein Hinweis, aber keine Messung.
+
+00:03:21.918 --> 00:03:29.046
+Eine Messung hast du erst, wenn du die
+Methode kennst, sie wiederholen kannst und
+das Protokoll danebenliegt.
+
+00:03:29.096 --> 00:03:33.195
+Alles andere kennzeichnest du als Behauptung
+oder verwirfst es.
+
+00:03:34.483 --> 00:03:37.226
+Drei Fehlerbilder kommen immer wieder vor.
+
+00:03:37.276 --> 00:03:41.016
+Der Satz, es hat gestern funktioniert, ist
+kein Nachweis.
+
+00:03:41.066 --> 00:03:44.074
+Ein Messwert ohne Protokoll ist nicht
+prüfbar.
+
+00:03:44.124 --> 00:03:49.393
+Und wenn das Modell selbst meldet, alles sei
+geprüft, ist das eine Selbstangabe.
+
+00:03:49.443 --> 00:03:56.973
+Deshalb gehört hinter jede Aussage ein
+Beleg, am besten ein Manifest oder eine
+Prüfung mit wiederholbarer Methode.
+
+00:03:57.023 --> 00:04:03.423
+Schein-Kennzahlen, also Kennzahlen mit
+schöner Formel und ohne Messgrundlage,
+fliegen dabei raus.
+
+00:04:04.692 --> 00:04:07.613
+Vier Stellschrauben machen einen Lauf
+wiederholbar.
+
+00:04:07.663 --> 00:04:13.498
+Pipeline-Skripte ersetzen Handarbeit, denn
+jeder Handgriff ist eine Stelle, die niemand
+dokumentiert.
+
+00:04:13.548 --> 00:04:17.868
+Versionsstände halten fest, welche Werkzeuge
+und Vorlagen im Lauf steckten.
+
+00:04:17.918 --> 00:04:20.024
+Seeds sind Startwerte für den Zufall.
+
+00:04:20.074 --> 00:04:26.083
+Bei vielen Werkzeugen lässt sich der Zufall
+damit wiederholen, bei Sprachmodellen oft
+nur eingeschränkt.
+
+00:04:26.133 --> 00:04:27.307
+Notiere sie trotzdem.
+
+00:04:27.357 --> 00:04:31.502
+Die Modellangabe sagt schließlich, welche
+Maschine den Lauf erzeugt hat.
+
+00:04:32.775 --> 00:04:33.284
+Jetzt du.
+
+00:04:33.334 --> 00:04:38.993
+Nimm eine Aufgabe, die du regelmäßig
+erledigst, etwa eine Auswertung oder einen
+Textentwurf.
+
+00:04:39.043 --> 00:04:42.344
+Lege einen Run-Ordner an und schreibe die
+Spec hinein.
+
+00:04:42.394 --> 00:04:48.302
+Speichere das Ergebnis als Result und trage
+die Prüfsummen von Spec und Result ins
+Manifest ein.
+
+00:04:48.352 --> 00:04:51.653
+Den Befehl dafür nennt dir ein Modell für
+dein System.
+
+00:04:51.703 --> 00:04:54.074
+Starte den Lauf mit derselben Spec neu.
+
+00:04:54.124 --> 00:04:56.867
+Gleiche Spec-Prüfsumme heißt gleiche
+Eingabe.
+
+00:04:56.917 --> 00:05:00.590
+Weicht das Result ab, ist das bei
+generierten Texten normal.
+
+00:05:00.640 --> 00:05:03.445
+Dann prüfst du es mit deinen
+Abnahmekriterien.

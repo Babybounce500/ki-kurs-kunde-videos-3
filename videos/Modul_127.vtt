@@ -1,0 +1,302 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:02.288
+Willkommen zum Modul Skalieren.
+
+00:00:02.338 --> 00:00:06.414
+Es geht darum, wie eine Fabrik wächst, ohne
+im Chaos zu versinken.
+
+00:00:06.464 --> 00:00:18.104
+Du lernst, warum eine Inventur vor jeder
+Skalierung steht, wie Dubletten sicher
+gefunden werden und warum ein Gateway mit
+vielen Apps einfacher zu pflegen ist als
+viele einzelne Adressen.
+
+00:00:18.154 --> 00:00:20.980
+Am Ende hast du eine eigene Inventur
+angelegt.
+
+00:00:22.233 --> 00:00:25.235
+Skalieren wird oft mit mehr Tempo
+verwechselt.
+
+00:00:25.285 --> 00:00:33.064
+In der Fabrik heißt es etwas anderes:
+Ordnung automatisieren, damit du nicht mehr
+jedes Stück von Hand anfassen musst.
+
+00:00:33.114 --> 00:00:38.306
+Wer skaliert, braucht eine Inventur, klare
+Stufen und eine einzige Eingangstür.
+
+00:00:38.356 --> 00:00:42.353
+Die Menge entsteht durch Wiederholbarkeit,
+nicht durch Fleiß.
+
+00:00:42.403 --> 00:00:45.073
+Genau das trainieren wir in diesem Modul.
+
+00:00:46.358 --> 00:00:51.023
+Die Linie der Skalierung hat fünf Schritte,
+die nacheinander folgen.
+
+00:00:51.073 --> 00:00:56.848
+Zuerst die Inventur: Du erfasst alle
+Projekte, Ordner, Versionen und
+Abhängigkeiten.
+
+00:00:56.898 --> 00:01:00.453
+Dann das Tiering, also die Einstufung in
+eine Stufe.
+
+00:01:00.503 --> 00:01:03.851
+Danach das Dedup, das Entfernen doppelter
+Stände.
+
+00:01:03.901 --> 00:01:07.457
+Die Priorisierung legt fest, was zuerst Wert
+bringt.
+
+00:01:07.507 --> 00:01:11.548
+Zum Schluss bündelst du das Brauchbare
+hinter einem Zugang.
+
+00:01:12.817 --> 00:01:18.870
+Bevor es weitergeht, lohnt ein Blick auf
+vier Begriffe aus der Fertigung und dem
+Betrieb.
+
+00:01:18.920 --> 00:01:24.082
+Der Takt beschreibt, in welchem Rhythmus
+fertige Stücke die Linie verlassen.
+
+00:01:24.132 --> 00:01:31.489
+Eine Charge oder ein Batch ist eine Gruppe
+von Aufträgen, die gemeinsam laufen und
+gemeinsam geprüft werden.
+
+00:01:31.539 --> 00:01:36.152
+Dedup steht für Deduplizierung, also das
+Entfernen doppelter Stände.
+
+00:01:36.202 --> 00:01:39.718
+Der Wächter beobachtet einen Lauf und meldet
+Hänger.
+
+00:01:39.768 --> 00:01:43.147
+Mehr dazu im Modul Betriebsführung und
+Gedächtnis.
+
+00:01:44.400 --> 00:01:50.556
+Stell dir vor, du hast zehn Apps, jede
+einzeln veröffentlicht, also mit eigenem
+Deployment.
+
+00:01:50.606 --> 00:01:54.920
+Jede hat ihre eigene Adresse, eigenes
+Hosting und eigene Pflege.
+
+00:01:54.970 --> 00:02:02.081
+Jede Änderung braucht eine eigene Prüfung,
+und vergessene Apps laufen weiter, ohne dass
+jemand hinschaut.
+
+00:02:02.131 --> 00:02:05.082
+Ein Gateway ist eine gemeinsame Eingangstür.
+
+00:02:05.132 --> 00:02:09.037
+Eine Adresse nimmt alle Anfragen an und
+leitet sie weiter.
+
+00:02:09.087 --> 00:02:12.038
+Zugang und Kontrolle liegen an einer Stelle.
+
+00:02:12.088 --> 00:02:18.380
+Dafür muss genau diese Stelle gut geprüft
+sein, denn fällt sie aus, sind alle Apps
+betroffen.
+
+00:02:19.650 --> 00:02:22.750
+Dubletten zu finden ist schwieriger, als es
+klingt.
+
+00:02:22.800 --> 00:02:28.802
+Der Name ist der schwächste Hinweis, denn
+zwei Dateien mit gleichem Titel können
+verschieden sein.
+
+00:02:28.852 --> 00:02:34.731
+Die Prüfsumme ist der exakte Fingerabdruck
+einer Datei: Gleiche Prüfsumme heißt
+gleicher Inhalt.
+
+00:02:34.781 --> 00:02:39.672
+Für Varianten, die sich nur ähnlich sind,
+braucht es einen unscharfen Vergleich.
+
+00:02:39.722 --> 00:02:44.180
+Jeder Treffer wird von einem Menschen
+geprüft, bevor etwas gelöscht wird.
+
+00:02:45.442 --> 00:02:48.667
+Der Dedup-Lauf lässt sich als kleines Skript
+schreiben.
+
+00:02:48.717 --> 00:02:52.776
+Er geht alle Dateien durch und berechnet pro
+Datei den Fingerabdruck.
+
+00:02:52.826 --> 00:02:55.872
+Hat er diesen schon gesehen, meldet er die
+Dublette.
+
+00:02:55.922 --> 00:02:57.302
+Sonst merkt er ihn sich.
+
+00:02:57.352 --> 00:02:59.148
+Wichtig: Das Skript meldet nur.
+
+00:02:59.198 --> 00:03:05.162
+Gelöscht wird erst nach Freigabe, denn ein
+falsches Löschen lässt sich nicht immer
+rückgängig machen.
+
+00:03:06.442 --> 00:03:10.018
+Die Einstufung ordnet jedes Projekt in eine
+Stufe ein.
+
+00:03:10.068 --> 00:03:14.584
+Fertige Projekte laufen stabil, sind geprüft
+und dürfen ins Gateway.
+
+00:03:14.634 --> 00:03:21.433
+Rohbau-Projekte funktionieren teilweise und
+brauchen Nacharbeit, also Korrektur, bevor
+sie live gehen.
+
+00:03:21.483 --> 00:03:26.267
+Ablage bedeutet: nicht mehr gepflegt, also
+archivieren statt ausliefern.
+
+00:03:26.317 --> 00:03:28.953
+Unklar heißt, dass du erst prüfen musst.
+
+00:03:29.003 --> 00:03:32.512
+Ein Projekt ohne Stufe bleibt ein
+unbekanntes Risiko.
+
+00:03:33.775 --> 00:03:38.266
+Ein Batch-Audit ist der Lauf, der alle
+Projekte in einem Durchgang prüft.
+
+00:03:38.316 --> 00:03:42.621
+Ein Skript geht durch den Bestand und
+schreibt pro Projekt eine Zeile.
+
+00:03:42.671 --> 00:03:47.535
+Die Tabelle zeigt Stufe, letzte Änderung,
+fehlende Dateien und doppelte Stände.
+
+00:03:47.585 --> 00:03:52.761
+Danach entscheidest du pro Stufe, was
+archiviert, nachgebaut oder ausgeliefert
+wird.
+
+00:03:52.811 --> 00:03:59.355
+Wichtig ist, dass der Audit jedes Mal
+dieselbe Tabelle erzeugt, sonst lässt sich
+Fortschritt nicht messen.
+
+00:04:00.608 --> 00:04:05.373
+Mehrere Läufe gleichzeitig beschleunigen die
+Arbeit, verteilen aber auch Fehler.
+
+00:04:05.423 --> 00:04:07.179
+Deshalb braucht es drei Dinge.
+
+00:04:07.229 --> 00:04:11.753
+Die Läufe bekommen eigene Ordner, damit sich
+Ergebnisse nicht überschreiben.
+
+00:04:11.803 --> 00:04:16.207
+Ein Wächter prüft jeden Lauf in festen
+Abständen und meldet Hänger sofort.
+
+00:04:16.257 --> 00:04:19.698
+Eine Stoppregel begrenzt den Schaden auf die
+eigene Linie.
+
+00:04:19.748 --> 00:04:22.828
+Wer diese Punkte weglässt, hat schnellere
+Unordnung.
+
+00:04:24.108 --> 00:04:27.717
+Das Fehlerbild ist klassisch: Man wächst
+ohne Inventur.
+
+00:04:27.767 --> 00:04:32.373
+Jede neue App bringt eigene Adresse, eigene
+Zugänge und eigene Fehler.
+
+00:04:32.423 --> 00:04:38.094
+Nach einiger Zeit weiß niemand mehr, welche
+Version gerade live ist und wer sie prüft.
+
+00:04:38.144 --> 00:04:42.618
+Dann kostet jede Suche Zeit, und das
+Wachstum wird zur Schuldenlast.
+
+00:04:42.668 --> 00:04:47.208
+Deshalb steht die Inventur am Anfang jeder
+Skalierung, nicht am Ende.
+
+00:04:48.483 --> 00:04:51.863
+Drei Kennzahlen zeigen, ob die Skalierung
+funktioniert.
+
+00:04:51.913 --> 00:04:55.418
+Der Anteil der Dubletten sagt, wie sauber
+die Ablage ist.
+
+00:04:55.468 --> 00:05:00.781
+Der Anteil der eingestuften Projekte zeigt,
+wie viel vom Bestand eine klare Stufe hat.
+
+00:05:00.831 --> 00:05:07.641
+Die Zahl der eigenen Auslieferungen pro App
+zeigt, wie viele getrennte Adressen und
+Hostings du pflegen musst.
+
+00:05:07.691 --> 00:05:12.443
+Miss sie regelmäßig, zum Beispiel jeden
+Monat, denn Chaos wächst meist leise.
+
+00:05:13.733 --> 00:05:14.317
+Jetzt du.
+
+00:05:14.367 --> 00:05:20.026
+Lege eine Tabelle für alle deine Projekte
+an, mit Name, Ort und letzter Änderung.
+
+00:05:20.076 --> 00:05:25.312
+Vergib danach jedem Projekt eine Stufe:
+fertig, Rohbau, Ablage oder unklar.
+
+00:05:25.362 --> 00:05:31.233
+Vergleiche anschließend die Prüfsummen,
+bevor du irgendetwas löschst, und melde nur.
+
+00:05:31.283 --> 00:05:38.986
+Lass dir dafür von einem Modell ein kleines
+Skript schreiben, das Prüfsummen berechnet
+und Treffer nur meldet.
+
+00:05:39.036 --> 00:05:46.104
+Markiere zum Schluss die fertigen Projekte,
+die später hinter einem gemeinsamen Zugang
+liegen sollen.
+
+00:05:46.154 --> 00:05:48.853
+Diese Tabelle ist deine erste Inventur.

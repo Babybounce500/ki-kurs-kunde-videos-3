@@ -1,0 +1,287 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:02.395
+Willkommen zum Modul Maschinenpark.
+
+00:00:02.445 --> 00:00:10.928
+Du lernst, welche Rollen Modelle in einer
+Fabrik übernehmen, wie du Aufgaben und
+Maschinen zuordnest und wie du Kosten und
+Fehler pro Rolle misst.
+
+00:00:10.978 --> 00:00:13.791
+Es geht nicht um Markennamen, sondern um
+Profile.
+
+00:00:13.841 --> 00:00:17.590
+Am Ende erstellst du eine eigene
+Maschinenkarte für ein Vorhaben.
+
+00:00:18.858 --> 00:00:21.428
+Modelle sind Maschinen mit eigenem Profil.
+
+00:00:21.478 --> 00:00:24.858
+Sie haben unterschiedliche Stärken, Grenzen
+und Preise.
+
+00:00:24.908 --> 00:00:30.971
+Wer nur nach Namen oder Preis auswählt,
+nimmt oft die falsche Maschine für eine
+bestimmte Aufgabe.
+
+00:00:31.021 --> 00:00:35.275
+Beschreibe deshalb zuerst die Aufgabe genau,
+dann wähle die Maschine.
+
+00:00:35.325 --> 00:00:41.138
+Die Frage lautet nicht, welches Modell das
+beste ist, sondern welches für diese Aufgabe
+passt.
+
+00:00:42.400 --> 00:00:45.740
+In der Fabrik zählt die Rolle, nicht die
+Marke.
+
+00:00:45.790 --> 00:00:50.285
+Der Architekt plant, zerlegt die Aufgabe und
+prüft den Entwurf.
+
+00:00:50.335 --> 00:00:54.036
+Der Umsetzer baut Dateien nach einem festen
+Auftrag.
+
+00:00:54.086 --> 00:00:58.580
+Die Routine erledigt viele einfache Stücke
+günstig und schnell.
+
+00:00:58.630 --> 00:01:02.115
+Der Prüfer gibt eine zweite, unabhängige
+Meinung.
+
+00:01:02.165 --> 00:01:06.154
+Spezialmaschinen übernehmen Vertonung, Bild
+oder Folien.
+
+00:01:06.204 --> 00:01:10.410
+Wenn das Modell dahinter wechselt, bleibt
+die Rolle stabil.
+
+00:01:11.692 --> 00:01:15.480
+Wie entscheidest du, welche Rolle eine
+Aufgabe braucht?
+
+00:01:15.530 --> 00:01:17.086
+Beginne mit dem Risiko.
+
+00:01:17.136 --> 00:01:24.204
+Bei hohem Risiko, etwa Architektur, Freigabe
+oder die Bewertung eines Ergebnisses, zählt
+Urteilskraft.
+
+00:01:24.254 --> 00:01:31.463
+Dort nimmst du das stärkste verfügbare
+Modell, planst eine zweite Meinung ein und
+misst die Fehlerquote.
+
+00:01:31.513 --> 00:01:38.302
+Bei geringem Risiko und klarer Vorlage
+reicht ein günstiges Routinemodell, geprüft
+per Stichprobe.
+
+00:01:39.567 --> 00:01:42.166
+So legst du die Aufgabenmatrix an.
+
+00:01:42.216 --> 00:01:49.099
+Erstens: Liste jede Art von Arbeit einzeln
+auf, etwa Entwurf, Bau, Prüfung und
+Vertonung.
+
+00:01:49.149 --> 00:01:55.954
+Zweitens: Schätze das Risiko, indem du
+fragst, was bei einem falschen Ergebnis
+passiert.
+
+00:01:56.004 --> 00:02:02.575
+Drittens: Notiere Preis je Stück und Zeit je
+Lauf, aber gemessen und nicht geschätzt.
+
+00:02:02.625 --> 00:02:09.197
+Viertens: Ordne jeder Aufgabe eine Rolle zu
+und benenne einen Ersatz für den Ausfall.
+
+00:02:10.483 --> 00:02:14.071
+Ein Vergleich zeigt dir, welches Modell für
+eine Rolle taugt.
+
+00:02:14.121 --> 00:02:23.434
+In der eigenen Fabrik entstand so dieselbe
+App in drei Varianten, jede mit einem
+anderen Modell gebaut, und erst der
+Vergleich zeigte, welche Variante trägt.
+
+00:02:23.484 --> 00:02:27.549
+Gib denselben Auftrag an zwei Modelle aus
+unterschiedlichen Familien.
+
+00:02:27.599 --> 00:02:32.976
+Beide Ergebnisse durchlaufen dieselben
+Prüfpunkte, ohne dass du weißt, wer
+geantwortet hat.
+
+00:02:33.026 --> 00:02:36.793
+Ergebnis, Kosten, Zeit und Fehler landen im
+Vergleichsprotokoll.
+
+00:02:38.067 --> 00:02:40.295
+Was passiert, wenn eine Maschine ausfällt?
+
+00:02:40.345 --> 00:02:44.796
+Dann springt eine Ausweichlösung ein, ein
+zweites Modell derselben Leistungsklasse.
+
+00:02:44.846 --> 00:02:48.864
+Der Wechsel wird protokolliert, damit später
+klar ist, woher ein Stück kam.
+
+00:02:48.914 --> 00:02:52.606
+Ein Fallback ist nur dann sauber, wenn sein
+Einsatz dokumentiert ist.
+
+00:02:52.656 --> 00:02:57.107
+Ohne Protokoll weißt du bei einem Fehler
+nicht, welche Maschine ihn verursacht hat.
+
+00:02:58.358 --> 00:03:00.039
+Eine Linie hat drei Ebenen.
+
+00:03:00.089 --> 00:03:04.910
+Ganz oben steht der Auftrag, also was die
+Linie will, unabhängig vom Modell.
+
+00:03:04.960 --> 00:03:11.128
+Darunter liegt die Konfiguration, die
+festlegt, welche Maschine für welche Rolle
+eingesetzt wird.
+
+00:03:11.178 --> 00:03:15.166
+Ganz unten steht das Modell selbst, das
+rechnet und formuliert.
+
+00:03:15.216 --> 00:03:22.538
+Hältst du die Konfiguration an einer Stelle,
+wechselst du eine Maschine an einer Stelle
+und nicht in jedem Auftrag.
+
+00:03:23.817 --> 00:03:26.724
+Drei Größen gehören in jede Maschinenkarte.
+
+00:03:26.774 --> 00:03:29.268
+Erstens die Kosten je fertigem Stück.
+
+00:03:29.318 --> 00:03:36.831
+Zweitens der Anteil, der beim ersten
+Durchlauf die Prüfung besteht, in der
+Fertigung First-Pass-Yield genannt.
+
+00:03:36.881 --> 00:03:38.619
+Drittens die Zeit je Lauf.
+
+00:03:38.669 --> 00:03:42.676
+Miss diese Werte pro Rolle und nicht für die
+gesamte Linie.
+
+00:03:42.726 --> 00:03:48.727
+Erst dann siehst du, wo sich ein teures
+Modell wirklich lohnt und wo es nur Geld
+kostet.
+
+00:03:49.983 --> 00:03:53.013
+Ein häufiger Fehler ist die falsche
+Verteilung.
+
+00:03:53.063 --> 00:03:57.601
+Das teuerste Modell landet bei der Routine,
+das billigste beim Urteil.
+
+00:03:57.651 --> 00:04:01.796
+Das passiert oft, weil niemand die Rollen
+getrennt gemessen hat.
+
+00:04:01.846 --> 00:04:05.204
+Teuer heißt nicht gut, günstig heißt nicht
+schlecht.
+
+00:04:05.254 --> 00:04:07.957
+Messen entscheidet, nicht das Preisschild.
+
+00:04:08.007 --> 00:04:11.693
+Notiere deshalb vor jeder Umstellung die
+Werte pro Rolle.
+
+00:04:12.983 --> 00:04:14.808
+So sieht eine Zeile je Rolle aus.
+
+00:04:14.858 --> 00:04:18.275
+Der Name der Rolle steht fest, auch wenn das
+Modell wechselt.
+
+00:04:18.325 --> 00:04:22.651
+Die Aufgabe ist beschrieben, das Modell und
+die Leistungsklasse sind benannt.
+
+00:04:22.701 --> 00:04:25.549
+Der Fallback steht bereit, bevor er
+gebraucht wird.
+
+00:04:25.599 --> 00:04:29.073
+Die Prüfung ist in der Konfiguration
+verankert, nicht im Kopf.
+
+00:04:29.123 --> 00:04:31.573
+So bleibt jeder Lauf später nachvollziehbar.
+
+00:04:32.858 --> 00:04:36.275
+Vier Stellschrauben bestimmen deinen
+Maschinenpark.
+
+00:04:36.325 --> 00:04:40.625
+Die Rollen mit Architekt, Umsetzer, Routine,
+Prüfer und Spezial.
+
+00:04:40.675 --> 00:04:44.296
+Die Aufgaben, jede mit Risiko bewertet und
+zugeordnet.
+
+00:04:44.346 --> 00:04:47.151
+Die Kosten, je Stück und je Lauf gemessen.
+
+00:04:47.201 --> 00:04:51.569
+Die Fehler, beim ersten Durchlauf und bei
+der Nacharbeit erfasst.
+
+00:04:51.619 --> 00:04:55.648
+Ohne Messung pro Rolle bleibt jede Zuordnung
+eine Vermutung.
+
+00:04:56.900 --> 00:04:57.429
+Jetzt du.
+
+00:04:57.479 --> 00:05:00.904
+Schreibe fünf Arbeiten auf, die dein
+Vorhaben braucht.
+
+00:05:00.954 --> 00:05:06.053
+Markiere bei jeder, ob ein Fehler nur Ärger,
+Nacharbeit oder Schaden verursacht.
+
+00:05:06.103 --> 00:05:09.400
+Vergib je Arbeit eine Rolle und eine
+Ausweichlösung.
+
+00:05:09.450 --> 00:05:14.999
+Führe danach einen Testlauf aus und notiere
+Kosten, Zeit und Fehler in einem Protokoll.
+
+00:05:15.049 --> 00:05:18.860
+Erst mit diesen Werten ist deine
+Maschinenkarte vollständig.

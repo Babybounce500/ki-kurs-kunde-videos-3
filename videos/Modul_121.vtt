@@ -1,0 +1,271 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.244
+Willkommen zum Modul Auftrag und Rohstoff.
+
+00:00:03.294 --> 00:00:12.892
+Du lernst, wie ein Prompt zum
+Fertigungsauftrag wird, mit Ziel, Regeln,
+Liste und Abnahme, und was als Rohstoff in
+eine Fabrik hineingehört.
+
+00:00:12.942 --> 00:00:21.850
+Am Ende kannst du einen Auftrag so
+schreiben, dass eine Linie damit arbeiten
+kann, und du erkennst, woran vage Aufträge
+scheitern.
+
+00:00:23.108 --> 00:00:25.793
+Eine Fabrik ist nur so gut wie ihre
+Aufträge.
+
+00:00:25.843 --> 00:00:32.236
+Ein Prompt ist deshalb kein Wunsch, den man
+hofft, sondern eine Anweisung, deren
+Ergebnis man prüfen kann.
+
+00:00:32.286 --> 00:00:37.038
+Wer ein Ergebnis nicht gegen einen Maßstab
+prüfen kann, hat nur einen Eindruck.
+
+00:00:37.088 --> 00:00:41.658
+Der Auftrag entscheidet also schon, ob die
+Linie später etwas abnehmen kann.
+
+00:00:42.942 --> 00:00:46.589
+Ein Fertigungsauftrag besteht aus mehreren
+Teilen.
+
+00:00:46.639 --> 00:00:50.951
+Das Ziel sagt, was entsteht, für wen und in
+welchem Format.
+
+00:00:51.001 --> 00:00:55.165
+Der Regelteil steht einmal oben und gilt für
+alle Stücke.
+
+00:00:55.215 --> 00:00:59.675
+Die Liste enthält die Einzelaufträge, je ein
+Stück pro Zeile.
+
+00:00:59.725 --> 00:01:07.142
+Die Abnahme nennt die Prüfpunkte, und das
+Feld Nie hält fest, was im Ergebnis niemals
+vorkommen darf.
+
+00:01:08.400 --> 00:01:11.027
+So kommst du vom Wunsch zum Auftrag.
+
+00:01:11.077 --> 00:01:16.158
+Erstens: Formuliere das Ziel in einem Satz,
+was entsteht und für wen.
+
+00:01:16.208 --> 00:01:23.000
+Zweitens: Sammle die Regeln, die überall
+gelten sollen, und schreibe sie einmal
+präzise auf.
+
+00:01:23.050 --> 00:01:27.090
+Drittens: Bringe die Einzelaufträge in eine
+feste Form.
+
+00:01:27.140 --> 00:01:34.750
+Viertens: Schreibe die Abnahme, und zwar so,
+dass jeder Punkt mit Ja oder Nein
+beantwortet werden kann.
+
+00:01:36.025 --> 00:01:42.114
+Der Rohstoff einer Fabrik ist alles, was die
+Maschine braucht, um richtig zu arbeiten.
+
+00:01:42.164 --> 00:01:47.753
+Dazu gehören wiederverwendbare
+Regelbausteine für Sprache, Format und
+Qualität.
+
+00:01:47.803 --> 00:01:50.822
+Beispiele zeigen gute und schlechte Muster.
+
+00:01:50.872 --> 00:01:59.745
+Negativregeln setzen klare Verbote, und
+eigene Texte oder Dokumente sind die
+Quellen, auf die sich das Ergebnis stützen
+soll.
+
+00:02:01.025 --> 00:02:04.686
+Vergleiche einen vagen Wunsch mit einem
+Fertigungsauftrag.
+
+00:02:04.736 --> 00:02:12.108
+Der Wunsch, eine Lern-App über
+Zeitmanagement zu bauen, erzeugt ein
+generisches Ergebnis, das niemand abnehmen
+kann.
+
+00:02:12.158 --> 00:02:17.483
+Der Fertigungsauftrag beschreibt feste
+Lektionen, Fragen je Lektion und eine
+Quelle.
+
+00:02:17.533 --> 00:02:21.322
+Jetzt gibt es Prüfpunkte, und jedes Stück
+lässt sich messen.
+
+00:02:21.372 --> 00:02:23.945
+Der Unterschied liegt nicht in der Länge.
+
+00:02:25.233 --> 00:02:29.588
+Verbote gehören in den Auftrag, nicht nur in
+deinen Kopf oder in den Chat.
+
+00:02:29.638 --> 00:02:34.706
+Wenn ein Auftrag nur sagt, was gut sein
+soll, muss das Modell raten, was verboten
+ist.
+
+00:02:34.756 --> 00:02:38.694
+Ein ausdrückliches Verbot macht das Erlaubte
+eng und damit prüfbar.
+
+00:02:38.744 --> 00:02:42.563
+Schreibe deshalb zu jeder Linie mindestens
+eine Negativregel auf.
+
+00:02:43.817 --> 00:02:49.364
+Damit Aufträge über viele Läufe stabil
+bleiben, brauchst du eine Bibliothek mit
+Versionen.
+
+00:02:49.414 --> 00:02:54.774
+Sie besteht aus einer Vorlage, einer
+Versionsnummer und einem Protokoll der
+Verwendung.
+
+00:02:54.824 --> 00:02:59.811
+Jede Änderung bekommt Datum und Nummer,
+damit alte Läufe nachvollziehbar bleiben.
+
+00:02:59.861 --> 00:03:03.978
+Veraltete Versionen markierst du, statt sie
+still zu überschreiben.
+
+00:03:04.028 --> 00:03:07.087
+So weißt du jederzeit, welche Version gerade
+gilt.
+
+00:03:08.358 --> 00:03:10.295
+Viele Aufträge kannst du bündeln.
+
+00:03:10.345 --> 00:03:18.847
+In der eigenen Fabrik entstand so eine ganze
+Spielefamilie: ein Regelteil oben, darunter
+Blöcke mit Spieltiteln, jeder Block ein
+eigener Lauf.
+
+00:03:18.897 --> 00:03:25.652
+Laut eigener Doku haben sich bis etwa zehn
+Aufträge in einem Prompt bewährt, solange
+der Regelteil gleich bleibt.
+
+00:03:25.702 --> 00:03:28.482
+Das ist ein Erfahrungswert, keine feste
+Grenze.
+
+00:03:28.532 --> 00:03:34.023
+Wichtig ist, dass jedes Stück danach einzeln
+herauskommt, damit du es einzeln prüfen
+kannst.
+
+00:03:34.073 --> 00:03:38.238
+Am Ende zählst du, wie viele Stücke
+angekommen sind und welche fehlen.
+
+00:03:39.525 --> 00:03:44.447
+Eine wichtige Kennzahl ist die Quote der
+Aufträge, die ohne Rückfrage durchlaufen.
+
+00:03:44.497 --> 00:03:47.176
+Sie zeigt, wie eindeutig deine Aufträge
+sind.
+
+00:03:47.226 --> 00:03:54.755
+Wenn viele Rückfragen kommen, liegt das
+meist am Ziel oder an fehlenden
+Abnahmekriterien, selten an einer schwachen
+Maschine.
+
+00:03:54.805 --> 00:03:58.575
+Miss die Quote über einige Läufe, bevor du
+den Auftrag änderst.
+
+00:03:59.858 --> 00:04:02.157
+Typische Fehler sind schnell benannt.
+
+00:04:02.207 --> 00:04:04.823
+Vage Ziele erzeugen generische Ergebnisse.
+
+00:04:04.873 --> 00:04:08.442
+Ohne Abnahme kann niemand sagen, ob ein
+Stück fertig ist.
+
+00:04:08.492 --> 00:04:13.139
+Regeln, die nur im Chat-Verlauf stehen,
+gehen beim nächsten Lauf verloren.
+
+00:04:13.189 --> 00:04:18.345
+Prüfe deshalb bei jedem Auftrag, ob er
+allein, ohne den Verlauf, verständlich ist.
+
+00:04:18.395 --> 00:04:23.868
+Regeln, die nur in deinem Kopf stehen, sind
+für die Linie unsichtbar und damit wertlos.
+
+00:04:25.150 --> 00:04:29.107
+Zum Schluss die vier Bausteine, die in jeden
+Auftrag gehören.
+
+00:04:29.157 --> 00:04:31.406
+Ziel, damit klar ist, was entsteht.
+
+00:04:31.456 --> 00:04:34.165
+Regeln, damit das Gemeinsame einmal steht.
+
+00:04:34.215 --> 00:04:37.187
+Die Verbote im Feld Nie gehören zum
+Regelteil.
+
+00:04:37.237 --> 00:04:39.617
+Liste, damit die Produktion skaliert.
+
+00:04:39.667 --> 00:04:43.099
+Abnahme, damit jedes Stück bestanden wird
+oder nicht.
+
+00:04:43.149 --> 00:04:47.500
+Fehlt einer dieser Bausteine, fehlt dem
+Auftrag etwas Wesentliches.
+
+00:04:47.550 --> 00:04:51.770
+Erst wenn alle vier stehen, ist der Auftrag
+bereit für die Linie.
+
+00:04:53.025 --> 00:04:53.563
+Jetzt du.
+
+00:04:53.613 --> 00:04:59.314
+Wähle ein kleines Vorhaben, das du gerade
+planst, etwa ein Werkzeug oder eine
+Lernhilfe.
+
+00:04:59.364 --> 00:05:03.366
+Schreibe das Ziel in einem Satz auf, was
+entsteht und für wen.
+
+00:05:03.416 --> 00:05:08.006
+Notiere drei Regeln, die für jedes Stück
+gelten, und eine Verbotsregel.
+
+00:05:08.056 --> 00:05:14.215
+Formuliere zum Schluss fünf Prüfpunkte, die
+jeweils mit Ja oder Nein beantwortet werden
+können.

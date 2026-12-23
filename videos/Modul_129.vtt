@@ -1,0 +1,273 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.459
+Willkommen zum Modul Betriebsführung und
+Gedächtnis.
+
+00:00:03.509 --> 00:00:08.482
+Hier geht es darum, wie eine Fabrik
+weiterläuft, wenn du gerade nicht am Platz
+bist.
+
+00:00:08.532 --> 00:00:16.793
+Du lernst, warum Wissen in Dateien gehört,
+wie Schutzregeln Fehler verhindern und wie
+ein Wächter Hänger erkennt, bevor sie
+Stunden kosten.
+
+00:00:16.843 --> 00:00:20.680
+Am Ende hast du eine kleine Betriebsmappe,
+die du selbst pflegst.
+
+00:00:21.942 --> 00:00:27.152
+Eine Fabrik, die nur läuft, solange du in
+der Sitzung sitzt, ist keine Fabrik.
+
+00:00:27.202 --> 00:00:35.178
+Betrieb heißt: Die Linie arbeitet weiter,
+überwacht sich selbst und lässt sich nach
+einer Pause sauber wieder anfahren.
+
+00:00:35.228 --> 00:00:37.134
+Dafür braucht sie Gedächtnis.
+
+00:00:37.184 --> 00:00:42.934
+Das sind Stellen, an denen der Stand
+festgehalten ist, und nicht nur deine
+Erinnerung.
+
+00:00:42.984 --> 00:00:47.722
+Sonst hängt jeder Fortschritt an einer
+Person und an einem Chatverlauf.
+
+00:00:48.983 --> 00:00:51.351
+Die Fabrik kennt drei Gedächtnisse.
+
+00:00:51.401 --> 00:00:54.599
+Das Arbeitsgedächtnis ist die laufende
+Sitzung.
+
+00:00:54.649 --> 00:00:56.672
+Es ist schnell, aber flüchtig.
+
+00:00:56.722 --> 00:01:07.935
+Das Projektgedächtnis sind Dateien wie die
+Regeldatei deines Agenten, der Statusbericht
+und die Übergabe, die im Projekt liegen und
+bei jedem Start gelesen werden.
+
+00:01:07.985 --> 00:01:18.853
+Das Langzeitgedächtnis sind Memory-Dateien
+und Runbooks, also
+Schritt-für-Schritt-Anleitungen für
+wiederkehrende Fälle, die über viele
+Projekte hinweg gelten.
+
+00:01:20.108 --> 00:01:21.869
+Der Handoff ist die Übergabe.
+
+00:01:21.919 --> 00:01:29.862
+Eine Handoff-Datei beantwortet vier Fragen:
+Wo stehen wir, was ist das Ziel, was ist der
+nächste Schritt und was ist noch offen.
+
+00:01:29.912 --> 00:01:37.293
+Mit einem Handoff-Prompt startest du eine
+neue Sitzung oder ein anderes Modell genau
+dort, wo das letzte aufgehört hat.
+
+00:01:37.343 --> 00:01:42.538
+Das spart das Nacherzählen und verhindert,
+dass Entscheidungen still verloren gehen.
+
+00:01:43.817 --> 00:01:46.225
+Schutzregeln sind Poka-Yoke im Betrieb.
+
+00:01:46.275 --> 00:01:51.645
+Poka-Yoke heißt, einen Fehler unmöglich zu
+machen, statt auf Aufmerksamkeit zu hoffen.
+
+00:01:51.695 --> 00:01:59.775
+Lege deshalb fest, welche Dateien und Ordner
+ein Agent nie ändert, und schreibe sie in
+eine Liste, die er vor jeder Aktion liest.
+
+00:01:59.825 --> 00:02:03.242
+Eine Regel, die nur im Fließtext steht, wird
+überlesen.
+
+00:02:03.292 --> 00:02:13.767
+Eine Liste ist besser, echter Schutz
+entsteht aber erst, wenn die Datei technisch
+gesperrt ist, etwa schreibgeschützt oder
+durch eine Sperre, die die Aktion blockiert.
+
+00:02:15.025 --> 00:02:16.054
+Arbeite in Etappen.
+
+00:02:16.104 --> 00:02:20.428
+Eine Etappe ist ein klar abgegrenzter Teil
+des Auftrags mit eigenem Ergebnis.
+
+00:02:20.478 --> 00:02:24.632
+Nach jeder Etappe prüft der Mensch das
+Ergebnis und gibt die nächste frei.
+
+00:02:24.682 --> 00:02:28.722
+Das klingt nach Bremsen, ist aber der Grund,
+warum Fehler klein bleiben.
+
+00:02:28.772 --> 00:02:34.005
+Ein Fehler in Etappe zwei kostet weniger als
+ein Fehler, der sich durch sieben Etappen
+zieht.
+
+00:02:35.275 --> 00:02:40.902
+Der Wächter ist ein Prozess, der in festen
+Abständen nachschaut, ob die Linie noch
+arbeitet.
+
+00:02:40.952 --> 00:02:44.667
+Feste Abstände heißt: Er prüft regelmäßig
+und nicht zufällig.
+
+00:02:44.717 --> 00:02:49.356
+Der Wächter ist eine Kontrollstation, kein
+zweites Modell, das klug urteilt.
+
+00:02:49.406 --> 00:02:53.985
+Er fragt nur: Gibt es Fortschritt, gibt es
+einen Fehler, steht etwas still?
+
+00:02:54.035 --> 00:02:56.885
+Das ist einfach, und genau deshalb
+verlässlich.
+
+00:02:58.150 --> 00:03:00.800
+Der Autopilot-Wecker ist ein geplanter
+Impuls.
+
+00:03:00.850 --> 00:03:10.368
+Er weckt die Linie in festen Abständen,
+prüft den Stand und startet den nächsten
+kleinen Schritt aus dem Arbeitsplan, also
+aus der geordneten Liste aller Schritte.
+
+00:03:10.418 --> 00:03:14.947
+Wichtig ist die Grenze: Der Wecker darf nur
+weitermachen, was freigegeben ist.
+
+00:03:14.997 --> 00:03:17.236
+Alles andere wartet auf einen Menschen.
+
+00:03:17.286 --> 00:03:21.580
+So läuft die Fabrik auch nachts, ohne dass
+dabei Unfreigegebenes passiert.
+
+00:03:22.858 --> 00:03:27.019
+Ein Hänger ist ein Lauf, der ohne
+Fehlermeldung nicht vorankommt.
+
+00:03:27.069 --> 00:03:30.322
+Genau das ist gefährlich, weil nichts rot
+leuchtet.
+
+00:03:30.372 --> 00:03:36.152
+Die Hänger-Regel legt fest, nach welcher
+Zeit ohne Fortschritt gestoppt und gemeldet
+wird.
+
+00:03:36.202 --> 00:03:39.391
+Das Stoppsignal heißt Andon, wie in der
+Fertigung.
+
+00:03:39.441 --> 00:03:44.768
+Laut eigener Doku wurde in einer Fabrik ein
+Hänger erst nach drei Stunden entdeckt.
+
+00:03:44.818 --> 00:03:46.128
+Danach kam die Regel.
+
+00:03:47.400 --> 00:03:51.023
+Ein Heartbeat ist ein regelmäßiges
+Lebenszeichen der Linie.
+
+00:03:51.073 --> 00:03:56.813
+Anders als beim Wächter meldet sich hier die
+Linie selbst, in festem Abstand: Ich laufe
+noch.
+
+00:03:56.863 --> 00:04:00.611
+Bleibt das Lebenszeichen aus, schlägt der
+Dead-Man-Switch an.
+
+00:04:00.661 --> 00:04:07.522
+Dieser Schalter macht einen stillen Ausfall
+sichtbar, denn ohne ihn bemerkt man einen
+toten Lauf oft erst spät.
+
+00:04:07.572 --> 00:04:11.320
+Dann gilt dasselbe wie beim Hänger:
+anhalten, melden, prüfen.
+
+00:04:12.608 --> 00:04:15.953
+Bevor eine Batch-Änderung läuft, wird der
+Stand gesichert.
+
+00:04:16.003 --> 00:04:17.709
+Hier scheitern viele Fabriken.
+
+00:04:17.759 --> 00:04:25.493
+Ein Batch über viele Dateien, der ohne
+Sicherung überschreibt, verursacht im
+schlimmsten Fall viel Nacharbeit, wenn etwas
+schiefgeht.
+
+00:04:25.543 --> 00:04:27.542
+Mit Sicherung ist der Rückweg kurz.
+
+00:04:27.592 --> 00:04:30.878
+Die Regel lautet: Erst sichern, dann ändern,
+dann prüfen.
+
+00:04:32.150 --> 00:04:35.392
+Was nur im Chat steht, ist beim nächsten
+Start verloren.
+
+00:04:35.442 --> 00:04:41.858
+Entscheidungen, Regeln und Stände gehören
+deshalb in Dateien, die die Fabrik selbst
+liest, bevor sie arbeitet.
+
+00:04:41.908 --> 00:04:50.970
+Das klingt nach Papierkram, ist aber die
+Voraussetzung dafür, dass du oder jemand
+anderes in einem halben Jahr dort
+weitermachen kann, wo es aufgehört hat.
+
+00:04:51.020 --> 00:04:52.910
+Wissen ist ein Produktionsmittel.
+
+00:04:54.192 --> 00:04:54.726
+Jetzt du.
+
+00:04:54.776 --> 00:04:59.206
+Baue in den nächsten Tagen die Betriebsmappe
+deines eigenen Projekts.
+
+00:04:59.256 --> 00:05:03.750
+Schreib zuerst die Handoff-Datei mit Stand,
+Ziel und nächstem Schritt.
+
+00:05:03.800 --> 00:05:07.839
+Danach trägst du die Dateien ein, die kein
+Agent anfassen darf.
+
+00:05:07.889 --> 00:05:16.084
+Lege eine Hänger-Regel mit Zeitgrenze fest,
+richte einen Prüfabstand für die Prüfung ein
+und setze den Lauf einmal bewusst aus.
+
+00:05:16.134 --> 00:05:21.472
+Gelingt die Fortsetzung allein aus der
+Handoff-Datei, funktioniert dein Gedächtnis.

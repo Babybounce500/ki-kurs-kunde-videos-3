@@ -1,0 +1,316 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.226
+Willkommen zum Modul Generieren am
+Fließband.
+
+00:00:03.276 --> 00:00:09.680
+Du lernst, warum gutes Generieren kein
+einzelner Prompt ist, sondern eine Linie mit
+klaren Stationen.
+
+00:00:09.730 --> 00:00:18.308
+Du siehst, wie Auftrag, Entwurf, Bau,
+Selbstprüfung und Übergabe ineinandergreifen
+und woran du erkennst, dass eine Linie
+funktioniert.
+
+00:00:18.358 --> 00:00:23.420
+Am Ende planst du eine eigene kleine Linie
+für ein Produkt, das dir wichtig ist.
+
+00:00:24.692 --> 00:00:26.508
+Das Bild kommt aus der Fertigung.
+
+00:00:26.558 --> 00:00:30.806
+Am Fließband wird ein Stück nach dem anderen
+an festen Stationen bearbeitet.
+
+00:00:30.856 --> 00:00:34.878
+Ein Modell schreibt auf Anfrage einen
+Entwurf, und oft sieht er gut aus.
+
+00:00:34.928 --> 00:00:39.346
+Ein Produkt wird daraus aber erst, wenn der
+Entwurf feste Stationen durchläuft.
+
+00:00:39.396 --> 00:00:46.472
+Jede Station nimmt einen Zwischenstand an,
+verändert ihn nach einer Regel und gibt ihn
+nur weiter, wenn die Regel erfüllt ist.
+
+00:00:47.733 --> 00:00:51.527
+Die Linie besteht aus fünf Stationen in
+fester Reihenfolge.
+
+00:00:51.577 --> 00:00:58.563
+Zuerst steht der Auftrag, also die
+Beschreibung dessen, was entstehen soll, mit
+Regeln und Abnahmekriterien.
+
+00:00:58.613 --> 00:01:02.602
+Dann folgt der Entwurf und danach der Bau
+des fertigen Stücks.
+
+00:01:02.652 --> 00:01:08.465
+Die Selbstprüfung kommt vor der Übergabe,
+damit Befunde nicht erst beim Nutzer
+auftauchen.
+
+00:01:08.515 --> 00:01:13.873
+Jede Station schreibt eine eigene
+Ausgabedatei, die die nächste Station lesen
+kann.
+
+00:01:13.923 --> 00:01:18.368
+Die Selbstprüfung ist ein erster Filter,
+keine unabhängige Kontrolle.
+
+00:01:18.418 --> 00:01:22.733
+Wie du von außen prüfst, lernst du im Modul
+zur Qualitätskontrolle.
+
+00:01:23.983 --> 00:01:26.550
+Stell den einzelnen Prompt neben die Linie.
+
+00:01:26.600 --> 00:01:31.783
+Der Prompt ist schnell gestartet, aber sein
+Ergebnis steckt in einer einzigen Antwort.
+
+00:01:31.833 --> 00:01:36.043
+Wenn es hakt, gibt es keinen Zwischenstand,
+an dem du ansetzen kannst.
+
+00:01:36.093 --> 00:01:45.901
+Die Linie braucht mehr Vorbereitung, dafür
+kannst du jeden Schritt ansehen, eine
+einzelne Station wiederholen und den
+nächsten Lauf mit derselben Vorlage starten.
+
+00:01:45.951 --> 00:01:50.283
+Der Unterschied liegt also nicht im Modell,
+sondern in der Organisation.
+
+00:01:51.567 --> 00:01:53.807
+Eine Linie braucht fünf Bausteine.
+
+00:01:53.857 --> 00:02:00.745
+Die Linien-Vorlage beschreibt die Stationen
+für genau einen Produkttyp, zum Beispiel für
+eine Lern-App.
+
+00:02:00.795 --> 00:02:05.460
+Die Auftragsdatei enthält Ziel, Regeln und
+die Liste der Einzelstücke.
+
+00:02:05.510 --> 00:02:11.589
+Das Übergabeprotokoll hält fest, was
+entstand, mit welchem Modell und mit welchem
+Ergebnis.
+
+00:02:11.639 --> 00:02:19.537
+Der nummerierte Ordner macht die Reihenfolge
+sichtbar, und die Prüfstation hält die Linie
+an, wenn etwas nicht stimmt.
+
+00:02:20.817 --> 00:02:22.466
+Ein einfaches Muster hilft.
+
+00:02:22.516 --> 00:02:28.318
+Lege für jede Station einen nummerierten
+Ordner an, im Beispiel vom Auftrag bis zur
+Übergabe.
+
+00:02:28.368 --> 00:02:33.478
+Die Nummer im Namen sorgt dafür, dass die
+Reihenfolge auch im Dateimanager stimmt.
+
+00:02:33.528 --> 00:02:38.701
+Jedes Ergebnis bekommt eine eigene Datei mit
+Datum, verwendetem Modell und Kennung.
+
+00:02:38.751 --> 00:02:45.057
+So kannst du später nachsehen, woher ein
+Stück stammt, und einen einzelnen Schritt
+neu laufen lassen.
+
+00:02:46.317 --> 00:02:49.249
+Die häufigste Falle ist die
+Mammut-Anweisung.
+
+00:02:49.299 --> 00:02:54.949
+Man bittet das Modell, Konzept, Code, Texte,
+Bilder und Tests in einem Zug zu liefern.
+
+00:02:54.999 --> 00:02:58.395
+Das wirkt effizient, weil es nur einen
+Schritt gibt.
+
+00:02:58.445 --> 00:03:02.570
+Wenn dann etwas fehlt, weißt du nicht,
+welcher Teil schiefging.
+
+00:03:02.620 --> 00:03:08.203
+Besser ist es, jede Station klein zu halten
+und nach jeder eine Ausgabe zu speichern.
+
+00:03:08.253 --> 00:03:11.517
+Dann bleibt ein Fehler dort, wo er
+entstanden ist.
+
+00:03:12.775 --> 00:03:14.813
+Nicht jede Linie sieht gleich aus.
+
+00:03:14.863 --> 00:03:20.771
+Eine Single-File-App braucht eine einzige
+HTML-Datei, die man leicht prüfen und
+wiederholen kann.
+
+00:03:20.821 --> 00:03:26.422
+Lern-Material braucht Folien, Sprechertext
+und Übungen als Paket, damit alles
+zusammenpasst.
+
+00:03:26.472 --> 00:03:32.012
+Ein Wissenskorpus braucht Quellen,
+Textabschnitte und eine Suche, die auf
+Quellen verweist.
+
+00:03:32.062 --> 00:03:37.171
+Eine mehrseitige Website braucht zusätzlich
+eine Prüfung vor jeder Veröffentlichung.
+
+00:03:37.221 --> 00:03:39.935
+Die Regel lautet: ein Produkttyp, eine
+Linie.
+
+00:03:43.400 --> 00:03:45.497
+Nun ein Beispiel aus der Praxis.
+
+00:03:45.547 --> 00:03:48.786
+Ein Spiel soll als einzelne HTML-Datei
+entstehen.
+
+00:03:48.836 --> 00:03:54.020
+Im Auftrag stehen Ziel, Spielregeln und die
+Punkte, die später geprüft werden.
+
+00:03:54.070 --> 00:03:57.040
+Der Entwurf legt Aufbau und Spielablauf
+fest.
+
+00:03:57.090 --> 00:04:05.295
+Im Bau entsteht daraus die Datei, und die
+Grafiken sind darin fest eingebaut, damit
+nichts Fremdes nachgeladen werden muss.
+
+00:04:05.345 --> 00:04:10.261
+Die Selbstprüfung vergleicht das Ergebnis
+mit der Liste der Abnahmepunkte.
+
+00:04:10.311 --> 00:04:17.710
+Erst die Übergabe mit Datei, Notiz und
+Prüfbericht im Ordner des Laufs macht das
+Spiel zu einem fertigen Stück.
+
+00:04:18.983 --> 00:04:23.183
+Die Linien unterscheiden sich im Produkt,
+aber nicht im Grundmuster.
+
+00:04:23.233 --> 00:04:29.309
+Die Linie für Spiele bekommt einen Auftrag,
+erzeugt eine Datei, prüft sie selbst und
+übergibt sie.
+
+00:04:29.359 --> 00:04:37.747
+Die Linie für Kurs-Material arbeitet
+genauso: Aus Folien wird ein Sprechertext,
+daraus ein Spickzettel, und am Ende steht
+eine Prüfung.
+
+00:04:37.797 --> 00:04:45.123
+Wenn du das Muster einmal verstanden hast,
+kannst du es auf weitere Produkte
+übertragen, ohne jedes Mal neu zu denken.
+
+00:04:46.400 --> 00:04:49.061
+Wie gut eine Linie ist, zeigen zwei Zahlen.
+
+00:04:49.111 --> 00:04:53.914
+Die erste ist die Durchlaufzeit, also die
+Zeit von der Idee bis zur Übergabe.
+
+00:04:53.964 --> 00:04:57.255
+Die zweite ist die Zahl der fertigen Stücke
+pro Lauf.
+
+00:04:57.305 --> 00:05:01.290
+Beide Werte schreibst du bei jedem Lauf in
+ein kurzes Protokoll.
+
+00:05:01.340 --> 00:05:07.026
+Dann zeigt sich, ob eine Änderung an der
+Linie wirklich hilft, und du musst nicht
+schätzen.
+
+00:05:07.076 --> 00:05:10.430
+Das Gefühl, es gehe schneller, reicht als
+Beleg nicht.
+
+00:05:11.692 --> 00:05:14.248
+Auf dieser Folie stehen die typischen
+Fehler.
+
+00:05:14.298 --> 00:05:18.129
+Der häufigste ist, dass Zwischenstände
+nirgends gespeichert werden.
+
+00:05:18.179 --> 00:05:21.025
+Dann muss man bei jedem Problem von vorn
+beginnen.
+
+00:05:21.075 --> 00:05:27.165
+Ebenso schlimm ist ein Schritt ohne Abnahme,
+denn dann gibt es nichts, woran man das
+Ergebnis messen kann.
+
+00:05:27.215 --> 00:05:34.463
+Das Gegenmittel ist einfach: Jede Station
+schreibt ihre Ausgabe, und jede Abnahme
+steht im Auftrag, bevor der Entwurf beginnt.
+
+00:05:34.513 --> 00:05:39.676
+Und damit kein Stück unbemerkt verschwindet,
+endet jeder Lauf mit einem
+Übergabeprotokoll.
+
+00:05:39.726 --> 00:05:42.572
+Dann lässt sich jeder Schritt einzeln
+wiederholen.
+
+00:05:43.858 --> 00:05:44.338
+Jetzt du.
+
+00:05:44.388 --> 00:05:47.048
+Wähle ein Produkt, das du regelmäßig
+brauchst.
+
+00:05:47.098 --> 00:05:50.760
+Lege dann fünf nummerierte Ordner an, von
+Auftrag bis Übergabe.
+
+00:05:50.810 --> 00:05:55.414
+Schreib in die Auftragsdatei dein Ziel,
+deine Regeln und drei Abnahmekriterien.
+
+00:05:55.464 --> 00:06:00.362
+Lass die Linie einmal für ein einziges Stück
+durchlaufen und speichere jede Ausgabe.
+
+00:06:00.412 --> 00:06:03.897
+Zum Schluss notierst du Durchlaufzeit,
+Ergebnis und Befunde.
+
+00:06:03.947 --> 00:06:08.728
+Beim nächsten Lauf vergleichst du das
+Protokoll, dann siehst du, was besser wurde.
